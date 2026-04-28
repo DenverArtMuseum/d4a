@@ -22,6 +22,7 @@ export default class Tiler {
     this.outputRoot = iiifConfig.dirs.outputRoot
     this.supportedExtensions = iiifConfig.formats.flatMap(({ input }) => input)
     this.tilesDir = iiifConfig.tilesDirName
+    this.tileQuality = iiifConfig.tileQuality
     this.tileSize = iiifConfig.tileSize
   }
 
@@ -34,7 +35,7 @@ export default class Tiler {
   async tile (inputPath, outputDir, options) {
     if (!inputPath) return
 
-    const { iiifEndpoint } = options
+    const { iiifEndpoint, tileQuality } = options
     let ext, name
     if (iiifEndpoint) {
       ext = '.jpg'
@@ -72,7 +73,10 @@ export default class Tiler {
     const format = this.formats.find(({ input }) => input.includes(ext))
 
     return sharp(imagePathOrBuf)
-      .toFormat(format.output.replace('.', ''))
+      .toFormat(format.output.replace('.', ''), {
+        quality: tileQuality || this.tileQuality,
+        mozjpeg: true
+      })
       .tile({
         id: new URL(path.join(outputDir, name), this.baseURI).toString(),
         layout: 'iiif',

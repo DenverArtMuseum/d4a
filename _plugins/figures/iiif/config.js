@@ -89,6 +89,11 @@ export default (eleventyConfig) => {
      */
     tilesDirName: 'tiles',
     /**
+     * Default JPEG compression quality for tiles
+     * @type {Number}
+     */
+    tileQuality: 80,
+    /**
      * Size in pixels of the smallest image tile after slicing
      * @type {Number}
      */

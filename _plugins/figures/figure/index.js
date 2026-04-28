@@ -28,7 +28,7 @@ const logger = chalkFactory('Figures:Figure', 'DEBUG')
  */
 export default class Figure {
   constructor (iiifConfig, imageProcessor, data) {
-    const { baseURI, dirs, manifestFileName } = iiifConfig
+    const { baseURI, dirs, manifestFileName, baseTileQuality } = iiifConfig
     const outputDir = path.join(dirs.outputPath, data.id)
     const outputPathname = path.posix.join(dirs.outputPath, data.id)
 
@@ -104,6 +104,7 @@ export default class Figure {
       media_id: mediaId,
       media_type: mediaType,
       src,
+      tile_quality: tileQuality,
       zoom
     } = data
 
@@ -139,6 +140,7 @@ export default class Figure {
     this.outputFormat = format && format.output
     this.processImage = imageProcessor
     this.src = src
+    this.tileQuality = tileQuality || baseTileQuality
     /**
      * We are disabling zoom for all sequence figures
      * our custom image-sequence component currently only supports static images
@@ -422,7 +424,8 @@ export default class Figure {
       logger.debug(`processing annotation image ${item.src}`)
       if (item.isImageService) this.validateImageForTiling(item.src)
       return item.src && this.processImage(item.src, this.outputDir, {
-        tile: item.isImageService
+        tile: item.isImageService,
+        tileQuality: this.tileQuality
       })
     }))
     const errors = results.flatMap(({ errors }) => errors || [])
@@ -443,6 +446,7 @@ export default class Figure {
     const processSrc = this.src ?? this.iiifImage
     const { errors } = await this.processImage(processSrc, this.outputDir, {
       tile: true,
+      tileQuality: this.tileQuality,
       iiifEndpoint: !!this.iiifImage,
       transformations
     })
@@ -468,6 +472,7 @@ export default class Figure {
       logger.debug(`processing sequence image ${item.src}`)
       return item.src && this.processImage(item.src, this.outputDir, {
         tile: item.isImageService,
+        tileQuality: this.tileQuality,
         transformations: isStartItem ? transformations : []
       })
     }))
