@@ -16,7 +16,7 @@
 // html
 // -----------------------------------------------------------------------------
 html {
-  font-size: $quire-base-font-size;
+  font-size: 100%;
   @media print {
     font-size: $print-base-font-size;
   }
@@ -37,6 +37,11 @@ html {
                                   supported by Chrome and Opera */
   }
   overflow-y: visible;
+}
+
+// Set base font size for pages. Use rems instead of px.
+body {
+  font-size: px-to-rem($quire-base-font-size);
 }
 
 // .quire-page
