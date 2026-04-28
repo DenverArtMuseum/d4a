@@ -49,6 +49,10 @@ $typeface-montserrat: 'Montserrat Variable', sans-serif;
 $quire-base-font-size: 1.25rem;
 $quire-page-paragraph-style: line-space; // or use indent
 
+$quire-base-type-padding-vert: 2.5rem;
+$quire-base-type-padding-horiz: 2.5rem;
+$quire-page-content-width: 53rem + (2 * $quire-base-padding-horiz);
+
 // Cover typography
 // -----------------------------------------------------------------------------
 $quire-cover-text-color: $white;
@@ -126,7 +130,6 @@ $quire-navigation-font: null; // navbar and next/prev buttons
 // Navbar
 // -----------------------------------------------------------------------------
 $navbar-height: 3rem;
-$quire-progress-bar-height: 2px;
 
 // Declare navbar colors
 $quire-navbar-color: null;
@@ -173,7 +176,7 @@ $quire-deepzoom-height: 500px;
 //  Heading Styles
 // -----------------------------------------------------------------------------
 
-$heading-1-font-size: 3em;
+$heading-1-font-size: 3rem;
 $heading-1-line-height: 1.15;
 $heading-2-font-size: 1.75rem;
 $heading-2-line-height: 1.15;

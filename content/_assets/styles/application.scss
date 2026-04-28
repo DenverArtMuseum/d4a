@@ -2,6 +2,7 @@
 // Application.scss
 // -----------------------------------------------------------------------------
 @import "bulma/sass/utilities/initial-variables.sass";
+@import "initial-utilities";
 @import "colors";
 @import "variables";
 
@@ -11,10 +12,11 @@
 // following variables are standard in Bulma, but are also used in, and
 // in some cases modified for, Quire as well.
 $gap: 16px;
-$tablet: 768px;
+$tablet: 600px;
 $desktop: 1024px;
-$fullhd: 1344px + (2 * $gap);
-$widescreen: 1152px + (2 * $gap);
+$fullhd: 1376px + (2 * $gap);
+$widescreen: 1184px + (2 * $gap);
+
 $box-shadow: 0 2px 3px rgba($off-black, 0.1), 0 0 0;
 
 :root {

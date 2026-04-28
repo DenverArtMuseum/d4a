@@ -18,24 +18,11 @@ $widescreen: 1152px + (2 * $gap) !default;
   }
   @include from($desktop) {
     margin: 0 auto;
-    max-width: $desktop + (1.25 * $gap);
-    width: $desktop + (1.25 * $gap);
+    max-width: $quire-page-content-width;
     &.is-fluid {
       margin-left: 4 * $gap;
       margin-right: 4 * $gap;
       max-width: none;
-      width: auto;
-    }
-  }
-  @include until($widescreen) {
-    &.is-widescreen {
-      max-width: $widescreen - (4 * $gap);
-      width: auto;
-    }
-  }
-  @include until($fullhd) {
-    &.is-fullhd {
-      max-width: $fullhd - (4 * $gap);
       width: auto;
     }
   }
