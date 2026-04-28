@@ -41,7 +41,7 @@ html {
 
 // Set base font size for pages. Use rems instead of px.
 body {
-  font-size: px-to-rem($quire-base-font-size);
+  font-size: $quire-base-font-size;
 }
 
 // .quire-page
