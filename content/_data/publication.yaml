@@ -10,33 +10,34 @@
 # ------------------------------------------------------------------------------
 # The publication's base URL, i.e. 'https://www.my-publication.org'
 url: 'http://localhost:8080'
+#url: 'https://d4a.denartmus.org/'
 
 # ------------------------------------------------------------------------------
 # Title & Description
-title: New Deal Photography
-subtitle: The Works of Dorothea Lange and Walker Evans
+title: Designing For Accessibility
+subtitle:
 reading_line:
-short_title:
+short_title: Designing For Accessibility
 
 description:
   one_line:
-  full: "In the 1930s, during America's worst financial crises, the administration of President Franklin D. Roosevelt employed photographers to document the plight of everyday folk in the Great Depression in order to push forward with their New Deal programs. Documentary photographers Dorothea Lange and Walker Evans were prolific frontrunners of these efforts and their extraordinary photographs continue to endure today. Their artistic and documentary mastery and historical importance provide key insight into a monumental turning point in American history."
+  full: "At the Denver Art Museum (DAM), accessibility is more than a compliance checkbox—it’s a commitment to creating an inclusive, welcoming space for all visitors. This publication explores the activities and impacts of the DAM’s transformative, three-year initiative, <em>Designing for Accessibility</em>, funded by the Institute of Museum and Library Services."
 
 # ------------------------------------------------------------------------------
 # Publication Details
 # ------------------------------------------------------------------------------
 
-pub_date: 2022-12-01 # YYYY-MM-DD
+pub_date: 2026-12-01 # YYYY-MM-DD
 language: en
-pub_type: book # book | journal-periodical | other
+pub_type: other # book | journal-periodical | other
 
 identifier:
   isbn:
 
 publisher:
-  - name: J. Paul Getty Trust
-    location: Los Angeles
-    url:
+  - name: Denver Art Museum
+    location: Denver, CO
+    url: https://www.denverartmuseum.org/
     logo: logo-getty.png
 
 # ------------------------------------------------------------------------------
@@ -60,7 +61,7 @@ contributor:
 # Copright & License
 # ------------------------------------------------------------------------------
 
-copyright: © 2022 J. Paul Getty Trust
+copyright: © 2026 Denver Art Museum
 
 license:
   name: Creative Commons Attribution 4.0 International License

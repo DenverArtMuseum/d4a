@@ -7,4 +7,4 @@ toc: false
 image: spiral-overlay.png
 ---
 
-In the 1930s, during America's worst financial crises, the administration of President Franklin D. Roosevelt employed photographers to document the plight of everyday folk in the Great Depression in order to push forward with their New Deal programs. Documentary photographers Dorothea Lange and Walker Evans were prolific frontrunners of these efforts and their extraordinary photographs continue to endure today. Their artistic and documentary mastery and historical importance provide key insight into a monumental turning point in American history.
+At the Denver Art Museum (DAM), accessibility is more than a compliance checkbox—it’s a commitment to creating an inclusive, welcoming space for all visitors. This publication explores the activities and impacts of the DAM’s transformative, three-year initiative, Designing for Accessibility, funded by the Institute of Museum and Library Services.
