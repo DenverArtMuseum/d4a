@@ -1,0 +1,112 @@
+
+.blog-link {
+  font-size: .8em;
+  font-style: italic;
+  margin: 2rem 0;
+}
+
+/*
+ * Page-level customizations
+ */
+.quire-page {
+
+  &__header {
+    &.hero {
+      .hero-body {
+        margin: 0;
+        padding: 3rem 0 1rem;
+
+        .quire-page__header__title {
+          margin: 0;
+        }
+
+        .quire-page__header__contributor {
+          margin: .875em 0 0;
+        }
+      }
+    }
+  }
+
+  &__content {
+    line-height: 1.75;
+
+    .container {
+      .content {
+        margin-top: 0;
+
+        h2 {
+          line-height: 1.4;
+          margin: 4rem 0 1rem;
+        }
+
+        h3 {
+          font-size: 1.1em;
+          font-style: normal;
+          line-height: 1.75;
+          margin: 2rem 0 0;
+        }
+
+        p {
+          line-height: 1.75;
+        }
+
+        /*
+         * Quire's default list styles are bonkers
+         * Literally the hardest and least customizable way to do things
+         * Or maybe it's Bulma that does this so wrong. Very possible
+         */
+        ul {
+          margin: 1em 0 2em;
+          padding-left: 2em;
+
+          &.expanded {
+            li {
+              margin: 1em 0;            
+            
+              &:first-child {
+                margin-top: 0;
+              }
+              &:last-child {
+                margin-bottom: 0;
+              }
+            }
+          }
+
+          li {
+            margin: 0;
+          }
+        }
+
+        figure {
+          .q-figure__caption {
+            font-size: .8em;
+          }
+        }
+      }
+    }
+  }
+
+}
+
+/*
+ * Figure customizations
+ * Default margin styles are crazy town. Complicated to override too.
+ */
+.q-figure {
+  &:not(.q-figure--group__item) {
+    border: none;
+    margin-top: 0 !important; // I hate that quire is making me use !important. Bad CSS.
+    margin-bottom: 1.25em !important;
+    padding: 0 0;
+  }
+
+  &.is-pulled-left {
+    margin-left: 0;
+    margin-right: 2em;
+  }
+
+  &.is-pulled-right {
+    margin-left: 2em;
+    margin-right: 0;
+  }
+}
