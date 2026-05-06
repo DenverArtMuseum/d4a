@@ -8,7 +8,7 @@
 
 $accent-color: null;
 
-$content-background-color: $white;
+$content-background-color: $off-white;
 $content-text-color: $off-black;
 $content-link-color: $link-color;
 $content-link-visited-color: $link-visited-color;
@@ -133,10 +133,10 @@ $quire-navigation-font: null; // navbar and next/prev buttons
 $navbar-height: 3rem;
 
 // Declare navbar colors
-$quire-navbar-color: null;
-$quire-navbar-hover-color: null;
-$quire-navbar-text-color: null;
-$quire-navbar-hover-text-color: null;
+$quire-navbar-color: $nav-background;
+$quire-navbar-hover-color: $link-color;
+$quire-navbar-text-color: $off-white;
+$quire-navbar-hover-text-color: $quire-navbar-text-color;
 $navbar-link-color: $link-color !default;
 $navbar-link-visited-color: $link-visited-color !default;
 $navbar-link-active-color: $link-active-color !default;

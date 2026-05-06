@@ -121,7 +121,7 @@ export default function (eleventyConfig) {
         <nav class="quire-navbar-controls">
           <div class="quire-navbar-controls__left">
             <div class="logo">
-              <a class="logo-link" href="/" title="Home" rel="home"><img src="/_assets/images/logo.svg" alt=""></a>
+              <a class="logo-link" href="/" title="Home" rel="home"><img src="/_assets/images/logo-white.svg" alt=""></a>
             </div>
           </div>
           <div class="quire-navbar-controls__center">
@@ -133,6 +133,16 @@ export default function (eleventyConfig) {
             </ul>
           </div>
           <div class="quire-navbar-controls__right">
+            <button class="quire-navbar-button search-button"
+              aria-controls="quire-search"
+              onclick="toggleSearch()">
+              <svg data-outputs-exclude="epub,pdf">
+                <switch>
+                  <use xlink:href="#search-icon"></use>
+                </switch>
+              </svg>
+              <span class="hide-small-screen text-label">Search</span>
+            </button>
             <button
               class="quire-navbar-button menu-button"
               id="quire-controls-menu-button"
@@ -146,17 +156,7 @@ export default function (eleventyConfig) {
                   <use xlink:href="#nav-icon"></use>
                 </switch>
               </svg>
-              <span class="visually-hidden">Contents</span>
-            </button>
-            <button class="quire-navbar-button search-button"
-              aria-controls="quire-search"
-              onclick="toggleSearch()">
-              <svg data-outputs-exclude="epub,pdf">
-                <switch>
-                  <use xlink:href="#search-icon"></use>
-                </switch>
-              </svg>
-              <span class="hide-small-screen text-label">Search</span>
+              <span class="hide-small-screen text-label">Contents</span>
             </button>
           </div>
         </nav>
