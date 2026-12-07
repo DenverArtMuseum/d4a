@@ -1,5 +1,29 @@
 figure_list:
 
+  - id: "access-at-dam-fig01"
+    src: figures/access-at-dam-fig01.jpg
+    caption: "Caption Needed"
+
+  - id: "access-at-dam-fig02"
+    src: figures/access-at-dam-fig02.jpg
+    caption: "Caption Needed"
+
+  - id: "access-at-dam-fig03"
+    src: figures/access-at-dam-fig03.jpg
+    caption: "Caption Needed"
+
+  - id: "access-at-dam-fig04"
+    src: figures/access-at-dam-fig04.jpg
+    caption: "Caption Needed"
+
+  - id: "access-at-dam-fig05"
+    src: figures/access-at-dam-fig05.jpg
+    caption: "Caption Needed"
+
+  - id: "access-at-dam-fig06"
+    src: figures/access-at-dam-fig06.jpg
+    caption: "Caption Needed"
+
   - id: "blog01-header"
     src: figures/blog01-header.jpg
     alt: "a group of women sitting around a table"
@@ -30,3 +54,47 @@ figure_list:
   - id: "blog02-fig04"
     src: figures/blog02-fig04.jpg
     alt: "people sitting in chairs in a circle at one of the working group sessions in one of the arts of Asia galleries"
+
+  - id: "foreword-fig01"
+    src: figures/foreword-fig01.jpg
+    caption: "Caption Needed"
+
+  - id: "foreword-fig02"
+    src: figures/foreword-fig02.jpg
+    caption: "Caption Needed"
+
+  - id: "foreword-fig03"
+    src: figures/foreword-fig03.jpg
+    caption: "Caption Needed"
+
+  - id: "foreword-fig04"
+    src: figures/foreword-fig04.jpg
+    caption: "Caption Needed"
+
+  - id: "phase1-fig01"
+    src: figures/phase1-fig01.jpg
+    caption: "Caption Needed"
+
+  - id: "phase1-fig02"
+    src: figures/phase1-fig02.jpg
+    caption: "Caption Needed"
+
+  - id: "phase1-fig03"
+    src: figures/phase1-fig03.jpg
+    caption: "Caption Needed"
+
+  - id: "phase1-fig04"
+    src: figures/phase1-fig04.jpg
+    caption: "Caption Needed"
+
+  - id: "phase1-fig05"
+    src: figures/phase1-fig05.jpg
+    caption: "Caption Needed"
+
+  - id: "phase1-fig06"
+    src: figures/phase1-fig06.jpg
+    caption: "Caption Needed"
+
+
+
+
