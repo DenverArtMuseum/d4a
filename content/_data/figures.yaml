@@ -95,6 +95,18 @@ figure_list:
     src: figures/phase1-fig06.jpg
     caption: "Caption Needed"
 
+  - id: "phase2-fig01"
+    src: figures/phase2-fig01.jpg
+    caption: "Caption Needed"
+
+  - id: "phase2-fig02"
+    src: figures/phase2-fig02.jpg
+    caption: "Caption Needed"
+
+  - id: "phase2-fig03"
+    src: figures/phase2-fig03.jpg
+    caption: "Caption Needed"
+
 
 
 

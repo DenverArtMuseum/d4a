@@ -21,6 +21,8 @@ Accessibility surveys can do more than measure culture — they can help build i
 
 ### Survey Design: From “a survey for staff” to “a survey built with staff”
 
+{% figure 'phase1-fig06', 'is-pulled-right' %}
+
 Early in the process, the project team realized how we built the survey would shape how useful it became and very quickly recognized a mismatch between the survey’s purpose (building shared institutional capacity) and a typical evaluator-led approach (efficient, but often “handed down”). The project team invited the cross-departmental Accessibility Advocates group to co-create the survey itself which shifted the survey from being a data-gathering instrument to being a capacity-building process: an opportunity to develop shared language amongst staff, surface discomfort with phrasing, and cultivate buy-in before any survey results were even collected. 
 
 The evaluator drafted 29 candidate questions as a starting pool aligned to the survey goals. The core team narrowed these to 24 for staff review. A shared Google Sheet enabled advocates to then review draft questions, debate wording, flagging discomfort, and ultimately shaping what the institution chose to ask—and how. Rankings were translated into a visual “sticker” method for an in-person debrief, where questions were grouped by level of support and revised collaboratively. In the end, the team selected 15 questions and decided to create two surveys, one for staff and one for volunteers, to better reflect role differences. 
@@ -29,10 +31,7 @@ The evaluator drafted 29 candidate questions as a starting pool aligned to the s
 
 As results emerged, the evaluator recognized that a static report would artificially constrain learning because the survey data contained meaningful variation across roles, departments, and lived experience. Survey results were then shared not as a static report, but through an interactive dashboard that helped to answer the real questions staff and leaders needed to explore. Accessibility work looks different depending on role, department, and lived experience—so the evaluator created an interactive dashboard with slicers to filter results in real time.
 
-{% figure 'phase1-fig01' %}
-
-## This allowed the team to explore patterns such as:
-
+This allowed the team to explore patterns such as:
 
 - staff vs. volunteers
 - frontline vs. behind-the-scenes roles
@@ -56,7 +55,7 @@ Overall, perceptions of DAM’s commitment to accessibility are high. Staff and 
 
 The biggest loss in co-creating the survey was efficiency. The biggest gain was institutional buy-in and shared language. The process reinforced a broader lesson that would reappear later in the project: accessibility-aligned work often requires slower, more participatory design, especially early, so outputs carry legitimacy and usability later.
 
-{% figure 'phase1-fig02' %}
+{% figure 'phase1-fig01' %}
 
 ## Listening Sessions: Gathering Community Feedback
 
@@ -120,4 +119,4 @@ The team accepted reduced facilitation consistency and less standardized questio
 
 This process reminded us that accessibility isn’t only about accommodations, it’s about power, design, and trust. When the museum shared control of the format, the community didn’t just provide feedback; they helped build a more inclusive way of working.
 
-{% figuregroup '3', 'phase1-fig04, phase1-fig05, phase1-fig06' %}
+{% figuregroup '3', 'phase1-fig04, phase1-fig05, phase1-fig02' %}

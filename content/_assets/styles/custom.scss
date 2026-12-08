@@ -10,8 +10,36 @@
  */
 .quire-page {
 
-  h2 {
-    text-transform: none;
+  // Quire's header styles are a spaghetti tangled mess of conflicting
+  // selectors and broken inheritance. There are so many arguments for
+  // a total CSS rewrite of Quire.
+  &__content .container .content {
+    h2, h3, h4, h5, h6 {
+      // I don't know what they were thinking with the original 1em margin
+      &:not(:first-child) {
+        margin-top: initial;
+      }
+
+      & + figure {
+        margin-top:1em;
+      }
+    }
+    h2, h2:not(:first-child) {
+      font-size: 2em;
+      line-height: 1.25;
+      margin:1.25em 0 .5em;
+      text-transform: none;
+    }
+    h3, h3:not(:first-child) {
+      font-size: 1.5em;
+      line-height: 1.25;
+      margin: 1.3333333em 0 .66666667em;
+    }
+    h4, h4:not(:first-child) {
+      font-size: 1em;
+      line-height: 1.75;
+      margin: 1.5em 0 0;
+    }
   }
 
   &__header {
