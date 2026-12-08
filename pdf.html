@@ -1,0 +1,1672 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <title>Designing For Accessibility</title>
+    <link rel="stylesheet" href="pdf.css" />
+  </head>
+  <body>
+  
+
+  <svg style="display:none">
+  <symbol id="left-arrow-icon" viewBox="17 0 18 32">
+    <path d="M23.1,11.1L21,9l-9,9l9,9l2.1-2.1L16.2,18L23.1,11.1z"/>
+  </symbol>
+  <symbol id="right-arrow-icon" viewBox="0 0 18 32">
+    <path d="M12.9,11.1L15,9l9,9l-9,9l-2.1-2.1l6.9-6.9L12.9,11.1z"/>
+  </symbol>
+  <symbol id="search-icon" viewBox="0 0 32 32">
+    <path d="M18.6,16.4h-1.2L17,16c1.5-1.7,2.3-3.9,2.3-6.3C19.3,4.3,15,0,9.7,0S0,4.3,0,9.7s4.3,9.7,9.7,9.7c2.4,0,4.6-0.9,6.3-2.3
+  l0.4,0.4v1.2l7.4,7.4l2.2-2.2L18.6,16.4z M9.7,16.4C6,16.4,3,13.4,3,9.7S6,3,9.7,3s6.7,3,6.7,6.7S13.4,16.4,9.7,16.4z"/>
+  </symbol>
+  <symbol id="nav-icon" viewBox="0 0 32 32">
+    <path d="M0,6.7h24.9V3.1H0V6.7z M0,13.8h24.9v-3.6H0V13.8z M0,20.9h24.9v-3.6H0V20.9z M28.4,20.9H32v-3.6h-3.6V20.9z M28.4,3.1v3.6
+  H32V3.1H28.4z M28.4,13.8H32v-3.6h-3.6V13.8z"/>
+  </symbol>
+  <symbol id="arrow-forward-icon" viewBox="0 0 32 32">
+    <path d="M16,5.3l-1.9,1.9l7.4,7.5H5.3v2.7h16.2l-7.4,7.5l1.9,1.9L26.7,16L16,5.3z"/>
+  </symbol>
+  <symbol id="home-icon" viewBox="0 0 32 32">
+    <path d="M11,18V6l-8.5,6L11,18z M11.5,12l8.5,6V6L11.5,12z"/>
+  </symbol>
+  <symbol id="start-icon" viewBox="0 0 32 32">
+    <path d="M8,5v14l11-7L8,5z"/>
+  </symbol>
+  <symbol id="down-arrow-icon" viewBox="0 0 32 32">
+    <path d="M16.6,8.6L12,13.2L7.4,8.6L6,10l6,6l6-6L16.6,8.6z"/>
+  </symbol>
+  <symbol id="link-icon" viewBox="0 0 20 20">
+    <path d="M3.3,16.7c-1.4-1.4-1.4-3.7,0-5.1l3.3-3.3L5,6.7L1.7,10c-2.3,2.3-2.3,6,0,8.3s6,2.3,8.3,0l3.3-3.3l-1.6-1.6l-3.3,3.3
+      C7,18.1,4.7,18.1,3.3,16.7z M7.5,14.1l6.6-6.6l-1.7-1.7l-6.6,6.6L7.5,14.1z M10,1.7L6.7,5l1.6,1.6l3.3-3.3c1.4-1.4,3.7-1.4,5.1,0
+      s1.4,3.7,0,5.1l-3.3,3.3l1.6,1.6l3.3-3.3c2.3-2.3,2.3-6,0-8.3S12.3-0.6,10,1.7z"/>
+  </symbol>
+  <symbol id="close-icon" viewBox="0 0 48 48">
+    <path d="M38 12.83L35.17 10 24 21.17 12.83 10 10 12.83 21.17 24 10 35.17 12.83 38 24 26.83 35.17 38 38 35.17 26.83 24z"/>
+  </symbol>
+  <symbol id="download-icon" viewBox="0 0 32 32">
+    <path d="M28.4,16v12.4H3.6V16H0v12.4c0,2,1.6,3.6,3.6,3.6h24.9c2,0,3.6-1.6,3.6-3.6V16H28.4z M17.8,17.2l4.6-4.6l2.5,2.5L16,24
+      l-8.9-8.9l2.5-2.5l4.6,4.6V0h3.6V17.2z"/>
+  </symbol>
+  <symbol id="plus-icon" viewBox="0 0 16 16">
+    <path
+      d="M26 0C11.664 0 0 11.663 0 26s11.664 26 26 26 26-11.663 26-26S40.336 0 26 0zm0 50C12.767 50 2 39.233 2 26S12.767 2 26 2s24 10.767 24 24-10.767 24-24 24z" />
+    <path
+      d="M38.5 25H27V14c0-.553-.448-1-1-1s-1 .447-1 1v11H13.5c-.552 0-1 .447-1 1s.448 1 1 1H25v12c0 .553.448 1 1 1s1-.447 1-1V27h11.5c.552 0 1-.447 1-1s-.448-1-1-1z" />
+  </symbol>
+  <symbol id="fullscreen-icon" viewBox="0 0 24 24">
+    <path d="M0 0h24v24H0z" fill="none"/><path d="M7 14H5v5h5v-2H7v-3zm-2-4h2V7h3V5H5v5zm12 7h-3v2h5v-5h-2v3zM14 5v2h3v3h2V5h-5z"/>
+  </symbol>
+  <symbol id="add-circle-icon" viewBox="0 0 20 20">
+    <path d="M9.25 14h1.5v-3.25H14v-1.5h-3.25V6h-1.5v3.25H6v1.5h3.25Zm.75 4q-1.646 0-3.104-.625-1.458-.625-2.552-1.719t-1.719-2.552Q2 11.646 2 10q0-1.667.625-3.115.625-1.447 1.719-2.541Q5.438 3.25 6.896 2.625T10 2q1.667 0 3.115.625 1.447.625 2.541 1.719 1.094 1.094 1.719 2.541Q18 8.333 18 10q0 1.646-.625 3.104-.625 1.458-1.719 2.552t-2.541 1.719Q11.667 18 10 18Zm0-1.5q2.708 0 4.604-1.896T16.5 10q0-2.708-1.896-4.604T10 3.5q-2.708 0-4.604 1.896T3.5 10q0 2.708 1.896 4.604T10 16.5Zm0-6.5Z"/>
+  </symbol>
+  <symbol id="rotation-icon" viewBox="0 0 24 24">
+    <path d="M8.76918 19.1836L7.77593 18.1904L9.67785 16.2779C7.68107 16.0073 6.01922 15.4801 4.6923 14.6961C3.36537 13.9121 2.7019 13.0201 2.7019 12.0202C2.7019 10.8314 3.60117 9.80777 5.3997 8.9493C7.19822 8.09082 9.39805 7.66158 11.9992 7.66158C14.6003 7.66158 16.8004 8.09082 18.5995 8.9493C20.3985 9.80777 21.298 10.8314 21.298 12.0202C21.298 12.8584 20.8103 13.633 19.835 14.344C18.8597 15.055 17.5679 15.5936 15.9596 15.9596V14.5298C17.2211 14.1965 18.1931 13.7907 18.8754 13.3125C19.5578 12.8343 19.899 12.4035 19.899 12.0202C19.899 11.4676 19.197 10.8362 17.7929 10.126C16.3888 9.4157 14.4582 9.06057 12.001 9.06057C9.5439 9.06057 7.61293 9.4157 6.20813 10.126C4.80331 10.8362 4.1009 11.4676 4.1009 12.0202C4.1009 12.4587 4.59338 12.9806 5.57833 13.5861C6.56328 14.1915 7.89133 14.6154 9.56248 14.8577L7.77593 13.0711L8.76918 12.0779L12.322 15.6308L8.76918 19.1836Z" />
+  </symbol>
+</svg>
+
+  <svg style="display:none" data-outputs-exclude="epub,pdf">
+  <symbol id="by" viewBox="0 0 60 60" xmlns="http://www.w3.org/2000/svg">
+  <path d="M29.9 0C38.3 0 45.4 2.9 51.2 8.7C57 14.5 59.9 21.6 59.9 30C59.9 38.4 57 45.4 51.3 51.1C45.2 57.1 38.1 60 29.8 60C21.7 60 14.7 57.1 8.7 51.2C2.9 45.3 0 38.2 0 30C0 21.8 2.9 14.7 8.8 8.7C14.6 2.9 21.7 0 29.9 0ZM30.1 5.4C23.3 5.4 17.5 7.8 12.8 12.6C7.9 17.6 5.5 23.4 5.5 30C5.5 36.6 7.9 42.4 12.8 47.2C17.7 52.1 23.4 54.5 30.2 54.5C36.9 54.5 42.7 52.1 47.7 47.2C52.4 42.7 54.8 36.9 54.8 30C54.8 23.2 52.4 17.4 47.6 12.6C42.6 7.8 36.8 5.4 30.1 5.4ZM38.1 22.6V34.9H34.7V49.5H25.4V34.8H22V22.6C22 22.1 22.2 21.6 22.6 21.2C23 20.8 23.4 20.6 24 20.6H36.3C36.8 20.6 37.2 20.8 37.6 21.2C37.9 21.6 38.1 22 38.1 22.6ZM25.8 14.8C25.8 12 27.2 10.6 30 10.6C32.8 10.6 34.2 12 34.2 14.8C34.2 17.6 32.8 19 30 19C27.2 19 25.8 17.6 25.8 14.8Z" fill="currentColor"/>
+  </symbol>
+   <symbol id="cc" viewBox="0 0 60 60" xmlns="http://www.w3.org/2000/svg">
+  <path d="M29.9 0C38.3 0 45.4 2.90484 51.3 8.81469C54.1 11.6194 56.3 14.8247 57.7 18.5309C59.3 22.1369 60 25.9432 60 30.0501C60 34.1569 59.3 38.0634 57.8 41.5693C56.4 45.1753 54.2 48.3806 51.4 51.0851C48.5 53.99 45.2 56.1937 41.4 57.6962C37.7 59.1987 33.8 60 29.9 60C26 60 22.1 59.1987 18.5 57.6962C14.9 56.1937 11.6 53.99 8.7 51.0851C5.8 48.1803 3.6 44.975 2.1 41.3689C0.6 37.7629 0 34.0568 0 30.0501C0 26.0434 0.8 22.2371 2.3 18.6311C3.8 15.025 6 11.6194 8.9 8.71452C14.6 2.90484 21.6 0 29.9 0ZM30.1 5.40901C23.2 5.40901 17.5 7.81302 12.8 12.621C10.4 15.025 8.6 17.7295 7.4 20.7346C6.1 23.7396 5.5 26.8447 5.5 30.0501C5.5 33.2554 6.1 36.3606 7.4 39.3656C8.7 42.3706 10.5 44.975 12.8 47.379C15.2 49.6828 17.8 51.4858 20.8 52.788C23.8 53.99 26.9 54.591 30.1 54.591C33.3 54.591 36.4 53.99 39.4 52.6878C42.4 51.3856 45.1 49.5826 47.6 47.2788C52.3 42.6711 54.6 36.9616 54.6 30.0501C54.6 26.7446 54 23.5392 52.8 20.6344C51.6 17.6294 49.8 15.025 47.5 12.7212C42.6 7.81302 36.8 5.40901 30.1 5.40901ZM29.7 25.0417L25.7 27.1452C25.3 26.2437 24.7 25.6427 24.1 25.2421C23.5 24.8414 22.9 24.7412 22.4 24.7412C19.7 24.7412 18.4 26.5442 18.4 30.0501C18.4 31.6528 18.7 32.9549 19.4 33.9566C20.1 34.9583 21.1 35.3589 22.4 35.3589C24.2 35.3589 25.4 34.4574 26.1 32.7546L29.8 34.6578C29 36.1603 27.9 37.2621 26.5 38.1636C25.1 38.9649 23.6 39.4658 21.9 39.4658C19.2 39.4658 17.1 38.6644 15.4 36.9616C13.8 35.3589 12.9 33.0551 12.9 30.0501C12.9 27.1452 13.7 24.9416 15.4 23.2387C17.1 21.5359 19.2 20.7346 21.7 20.7346C25.4 20.7346 28.1 22.1369 29.7 25.0417ZM47 25.0417L43 27.1452C42.6 26.2437 42 25.6427 41.4 25.2421C40.8 24.8414 40.2 24.7412 39.6 24.7412C36.9 24.7412 35.6 26.5442 35.6 30.0501C35.6 31.6528 35.9 32.9549 36.6 33.9566C37.3 34.9583 38.3 35.3589 39.6 35.3589C41.3 35.3589 42.6 34.4574 43.3 32.7546L47.1 34.6578C46.3 36.1603 45.2 37.2621 43.8 38.1636C42.4 38.9649 40.9 39.4658 39.2 39.4658C36.5 39.4658 34.3 38.6644 32.7 36.9616C31.1 35.3589 30.3 33.0551 30.3 30.0501C30.3 27.1452 31.1 24.9416 32.8 23.2387C34.5 21.5359 36.6 20.7346 39.1 20.7346C42.8 20.7346 45.4 22.1369 47 25.0417Z" fill="currentColor"/>
+  </symbol>
+   <symbol id="nc" viewBox="0 0 60 60" xmlns="http://www.w3.org/2000/svg">
+  <path d="M30 0C38.4 0 45.5 2.9 51.3 8.7C57.1 14.5 60 21.6 60 30C60 38.4 57.1 45.4 51.4 51.1C45.3 57.1 38.2 60 29.9 60C21.8 60 14.7 57 8.80001 51.1C2.90001 45.2 0 38.2 0 30C0 21.8 2.90001 14.7 8.80001 8.7C14.7 2.9 21.8 0 30 0ZM6.90001 21.9C6.00001 24.4 5.60001 27.1 5.60001 30C5.60001 36.6 8.00001 42.4 12.9 47.3C17.8 52.1 23.6 54.5 30.3 54.5C37.1 54.5 42.9 52.1 47.8 47.2C49.6 45.5 50.9 43.8 51.9 41.9L40.6 36.9C40.2 38.8 39.3 40.3 37.7 41.5C36.2 42.7 34.4 43.4 32.3 43.6V48.2H28.8V43.6C25.5 43.6 22.4 42.4 19.7 40L23.8 35.8C25.8 37.6 28 38.5 30.5 38.5C31.5 38.5 32.4 38.3 33.2 37.8C33.9 37.3 34.3 36.6 34.3 35.5C34.3 34.7 34 34.1 33.5 33.7L30.6 32.5L27.1 30.9L22.3 28.8L6.90001 21.9ZM30.2 5.4C23.4 5.4 17.6 7.8 12.9 12.6C11.7 13.8 10.6 15.1 9.60001 16.6L21.1 21.7C21.6 20.1 22.5 18.9 23.9 17.9C25.3 17 26.9 16.4 28.8 16.3V11.7H32.3V16.3C35.1 16.4 37.5 17.4 39.8 19.1L35.9 23.1C34.2 21.9 32.5 21.3 30.8 21.3C29.9 21.3 29 21.5 28.3 21.8C27.6 22.2 27.2 22.8 27.2 23.6C27.2 23.9 27.3 24.1 27.5 24.4L31.3 26.1L33.9 27.3L38.7 29.4L54.1 36.3C54.6 34.2 54.9 32.1 54.9 29.9C54.9 23 52.5 17.2 47.7 12.5C42.8 7.8 37 5.4 30.2 5.4Z" fill="currentColor"/>
+  </symbol>
+   <symbol id="nd" viewBox="0 0 60 60" xmlns="http://www.w3.org/2000/svg">
+  <path d="M30 0C38.4 0 45.5 2.9 51.3 8.7C57.1 14.5 60 21.6 60 30C60 38.4 57.1 45.4 51.4 51.1C45.4 57 38.2 60 29.9 60C21.8 60 14.8 57.1 8.8 51.2C2.90001 45.3 0 38.3 0 30C0 21.8 2.90001 14.7 8.8 8.7C14.8 2.9 21.8 0 30 0ZM30.2 5.4C23.4 5.4 17.6 7.8 12.9 12.6C8.00001 17.6 5.60001 23.4 5.60001 30C5.60001 36.7 8.00001 42.4 12.9 47.3C17.8 52.2 23.5 54.6 30.3 54.6C37 54.6 42.8 52.2 47.8 47.3C52.5 42.7 54.9 37 54.9 30.1C54.9 23.2 52.5 17.5 47.7 12.7C42.8 7.8 37 5.4 30.2 5.4ZM41.5 22.9V28H19.7V22.9H41.5ZM41.5 32.6V37.7H19.7V32.6H41.5Z" fill="currentColor"/>
+  </symbol>
+   <symbol id="sa" viewBox="0 0 60 60" xmlns="http://www.w3.org/2000/svg">
+  <path d="M30 0C38.4 0 45.5 2.9 51.3 8.7C57.1 14.5 60 21.6 60 30C60 38.4 57.1 45.4 51.4 51.1C45.4 57 38.2 60 29.9 60C21.8 60 14.8 57.1 8.8 51.2C2.9 45.3 0 38.3 0 30C0 21.8 2.9 14.7 8.8 8.7C14.8 2.9 21.8 0 30 0ZM30.2 5.4C23.4 5.4 17.6 7.8 12.9 12.6C8.00001 17.6 5.60001 23.4 5.60001 30C5.60001 36.7 8.00001 42.4 12.9 47.2C17.8 52.1 23.5 54.5 30.3 54.5C37 54.5 42.8 52.1 47.8 47.2C52.5 42.6 54.9 36.9 54.9 30C54.9 23.1 52.5 17.4 47.7 12.6C42.8 7.8 37 5.4 30.2 5.4ZM16.8 25.8C17.4 22.1 18.9 19.3 21.2 17.3C23.6 15.3 26.5 14.3 29.9 14.3C34.6 14.3 38.4 15.8 41.1 18.9C43.9 21.9 45.3 25.8 45.3 30.6C45.3 35.2 43.9 39 41 42.1C38.1 45.2 34.4 46.7 29.7 46.7C26.3 46.7 23.4 45.7 20.9 43.6C18.4 41.6 17 38.7 16.5 34.9H24.1C24.3 38.5 26.5 40.4 30.7 40.4C32.8 40.4 34.5 39.5 35.8 37.7C37.1 35.9 37.7 33.4 37.7 30.4C37.7 27.2 37.1 24.8 35.9 23.1C34.7 21.4 33 20.6 30.8 20.6C26.8 20.6 24.5 22.4 24 25.9H26.2L20.3 31.8L14.4 25.9L16.8 25.8Z" fill="currentColor"/>
+  </symbol>
+   <symbol id="zero" viewBox="0 0 60 60" xmlns="http://www.w3.org/2000/svg">
+  <path d="M30 12.7C20.1 12.7 17.6 22 17.6 30C17.6 37.9 20.1 47.3 30 47.3C39.9 47.3 42.4 38 42.4 30C42.4 22.1 39.9 12.7 30 12.7ZM30 19.2C30.4 19.2 30.8 19.3 31.1 19.3C31.8 19.9 32.2 20.8 31.5 21.9L24.9 34C24.7 32.5 24.7 31 24.7 29.8C24.7 26.5 24.9 19.2 30 19.2ZM34.9 24.8C35.2 26.7 35.3 28.6 35.3 30C35.3 33.5 35.1 40.8 30 40.8C29.6 40.8 29.2 40.8 28.9 40.7C28.8 40.7 28.8 40.7 28.7 40.6C28.6 40.6 28.5 40.5 28.4 40.5C27.3 40 26.6 39.1 27.6 37.6L34.9 24.8Z" fill="currentColor"/>
+  <path d="M29.9 0C21.6 0 14.6 2.9 8.8 8.7C5.9 11.6 3.7 14.9 2.2 18.6C0.699997 22.2 0 26 0 30C0 34 0.699997 37.8 2.2 41.4C3.7 45 5.9 48.3 8.7 51.1C11.6 54 14.8 56.2 18.4 57.7C22.2 59.3 26 60 29.9 60C33.9 60 37.7 59.2 41.4 57.7C45.1 56.2 48.4 54 51.4 51.1C54.2 48.4 56.4 45.2 57.8 41.6C59.3 38 60 34.1 60 30C60 25.9 59.3 22.1 57.8 18.5C56.3 14.9 54.2 11.6 51.4 8.8C45.5 2.9 38.3 0 29.9 0ZM30.1 5.4C36.9 5.4 42.7 7.8 47.5 12.6C49.8 14.9 51.6 17.6 52.8 20.5C54 23.5 54.6 26.6 54.6 29.9C54.6 36.8 52.2 42.5 47.6 47.1C45.2 49.5 42.4 51.3 39.4 52.5C36.4 53.8 33.3 54.4 30.1 54.4C26.8 54.4 23.7 53.8 20.8 52.6C17.8 51.3 15.2 49.6 12.8 47.2C10.4 44.8 8.6 42.2 7.3 39.2C6.1 36.2 5.4 33.1 5.4 29.9C5.4 26.6 6 23.5 7.3 20.6C8.6 17.6 10.4 14.9 12.8 12.5C17.4 7.8 23.2 5.4 30.1 5.4Z" fill="currentColor"/>
+  </symbol>
+
+</svg>
+
+
+  
+    <section class="quire-page quire-cover" data-footer-page-title="Cover" id="page-index">
+          <section class="quire-cover__hero hero is-fullheight">
+            <div class="quire-cover__overlay" style="
+                background-image: url(&quot;/_assets/images/spiral-overlay.png&quot;);
+              ">
+              
+            </div>
+            <div class="quire-cover__hero-body hero-body">
+              <div class="container is-fluid">
+                <h1 class="title" id="page-header-index">
+                  Designing For Accessibility
+                </h1>
+
+                <div class="contributor">
+                  <span class="visually-hidden">Contributors: </span>
+
+                  <em>Danielle Schulz and Mariah Moore</em>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <section class="quire-cover__more next-page">
+            <div class="quire-cover__more-body hero-more">
+              <a href="#page-cover-content">
+                
+                
+              </a>
+            </div>
+          </section>
+
+          <section id="cover-content" class="section quire-page__content">
+            <div class="container is-fluid">
+              <div class="content">
+                <p>
+                  At the Denver Art Museum (DAM), accessibility is more than a
+                  compliance checkbox—it’s a commitment to creating an
+                  inclusive, welcoming space for all visitors. This publication
+                  explores the activities and impacts of the DAM’s
+                  transformative, three-year initiative, Designing for
+                  Accessibility, funded by the Institute of Museum and Library
+                  Services.
+                </p>
+              </div>
+            </div>
+          </section>
+
+          
+        </section>
+  
+    <section class="quire-page half-title-page" data-footer-page-title="" id="page-pdf-epub-half-title">
+          <section class="half-title">
+            <p>Designing For Accessibility</p>
+          </section>
+        </section>
+  
+    <section class="quire-page title-page" data-footer-page-title="" id="page-pdf-epub-title">
+          <section class="title-block">
+            <h1 class="title" id="designing-for-accessibility">
+              Designing For Accessibility
+            </h1>
+            <p class="contributor">Danielle Schulz and Mariah Moore</p>
+          </section>
+          <section class="publisher-block">
+            <p class="publisher">Denver Art Museum, Denver, CO</p>
+          </section>
+        </section>
+  
+    <section class="quire-page copyright-page" data-footer-page-title="" id="page-pdf-epub-copyright">
+          <section class="quire-page__header hero">
+            <div class="hero-body">
+              <h1 class="quire-page__header__title" id="undefined"></h1>
+              <div class="quire-page__header__contributor"></div>
+            </div>
+          </section>
+
+          <section class="section quire-page__content">
+            <div class="container">
+              <div class="content">
+                <div class="quire-copyright">
+                  <img src="_assets/images/logo-white.png" class="copyright__publisher-logo" alt="Denver Art Museum">
+                  <p>© 2026 Denver Art Museum</p>
+                  <a class="quire-copyright__icon__link" href="https://creativecommons.org/licenses/by/4.0/" rel="license" target="_blank">
+                    <svg class="quire-copyright__icon">
+                      <use xlink:href="#cc"></use>
+                    </svg>
+                    <svg class="quire-copyright__icon">
+                      <use xlink:href="#by"></use>
+                    </svg>
+                  </a>
+                  <div class="is-screen-only">
+                    This work is licensed under a
+                    <a rel="license" href="https://creativecommons.org/licenses/by/4.0/" target="_blank">Creative Commons Attribution 4.0 International License</a>.
+                    <span class="is-print-only">
+                      To view a copy of this license visit
+                      <a href="https://creativecommons.org/licenses/by/4.0/">https://creativecommons.org/licenses/by/4.0/</a>.
+                    </span>
+                  </div>
+                  <div class="is-print-only">
+                    This work is licensed under a
+                    <a rel="license" href="https://creativecommons.org/licenses/by/4.0/" target="_blank">Creative Commons Attribution 4.0 International License</a>.
+                    <span class="is-print-only">
+                      To view a copy of this license visit
+                      <a href="https://creativecommons.org/licenses/by/4.0/">https://creativecommons.org/licenses/by/4.0/</a>.
+                    </span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <section class="section quire-page__content">
+            <div class="container">
+              
+            </div>
+          </section>
+        </section>
+  
+    <section class="quire-page quire-contents" data-footer-page-title="Contents" id="page-contents">
+          <section class="quire-page__header hero">
+            <div class="hero-body">
+              <h1 class="quire-page__header__title" id="contents">Contents</h1>
+              <div class="quire-page__header__contributor"></div>
+            </div>
+          </section>
+
+          <section class="section quire-page__content">
+            <div class="container">
+              <div class="quire-contents-list list">
+                
+                
+                <nav class="table-of-contents menu-list" data-outputs-include="pdf">
+                  <ol class="table-of-contents-list">
+                    <li class="level-0 page-item">
+                      <a href="#page-d4a-foreword">Foreword</a>
+                    </li>
+                    <li class="level-0 page-item">
+                      <a href="#page-d4a-access-at-dam">Accessibility at the DAM: Past to Present</a>
+                    </li>
+                    <li class="level-0 page-item">
+                      <a href="#page-d4a-phase-1">Phase 1</a>
+                    </li>
+                    <li class="level-0 page-item">
+                      <a href="#page-d4a-phase-2">Phase 2</a>
+                    </li>
+                    <li class="level-0 section-item">
+                      <a href="#page-d4a-updates">Project Updates</a>
+
+                      <ol class="table-of-contents-list">
+                        <li class="level-1 page-item">
+                          <a href="#page-d4a-updates-blog01">Collaborate with our Designing for Accessibility
+                            Project<span class="contributor-divider"> — </span><span class="contributor"><span class="quire-contributor">Holly Harmon</span></span></a>
+                        </li>
+                        <li class="level-1 page-item">
+                          <a href="#page-d4a-updates-blog02">Year One Update<span class="contributor-divider">
+                              — </span><span class="contributor"><span class="quire-contributor">Holly Harmon</span></span></a>
+                        </li>
+                      </ol>
+                    </li>
+                    <li class="level-0 page-item">
+                      <a href="#page-d4a-contributors">Contributors</a>
+                    </li>
+                  </ol>
+                </nav>
+                <div class="content"></div>
+              </div>
+              
+            </div>
+          </section>
+        </section>
+  
+    <section class="quire-page quire-splash" data-footer-page-title="Foreword" id="page-foreword">
+          <section class="quire-page__header hero">
+            <div class="hero-body">
+              <h1 class="quire-page__header__title" id="page-header-foreword">
+                Foreword
+              </h1>
+
+              <div class="quire-page__header__contributor"></div>
+            </div>
+          </section>
+
+          <section class="section quire-page__content">
+            <div class="container">
+              <div class="content no-image-above">
+                <p>
+                  <strong>At the Denver Art Museum (DAM), accessibility is more than
+                    a compliance checkbox</strong>—it’s a commitment to creating an inclusive, welcoming space
+                  for all visitors. The
+                  <em>Designing for Accessibility Tool Kit</em> explores the
+                  activities and impacts of the DAM’s transformative,
+                  multi-phase initiative that explored how a large art museum
+                  could strengthen accessibility practices through staff
+                  learning, community engagement, and co-designing with disabled
+                  participants.
+                </p>
+                <p>
+                  <strong>Denver has a unique connection to the disability rights
+                    movement.</strong>
+                  Like other civil rights movements, the disability rights
+                  movement sought to challenge negative attitudes and demand
+                  inclusion, justice, and equitable opportunities for people
+                  with disabilities. On July 5, 1978, nineteen disabled
+                  activists from Denver, known as the “Gang of 19”, protested
+                  the inaccessibility of the city’s Regional Transportation
+                  District (RTD) buses. Locally, these protests led to an
+                  agreement with RTD to ensure that one-third of Denver’s buses
+                  be made wheelchair-accessible, and nationally, the Denver
+                  protests helped spark momentum across the country that
+                  eventually culminated in the landmark passage of the Americans
+                  with Disabilities Act of 1990 (ADA).
+                </p>
+                <p>
+                  <strong>The DAM has a solid foundation in disability access
+                    programs.</strong>
+                  Within the Learning &amp; Engagement Department (L&amp;E),
+                  both the Interpretive Engagement and Lifelong Learning and
+                  Accessibility divisions are staffed with professional
+                  educators who are leaders in the fields of accessibility,
+                  interpretation, and museum education.
+                </p>
+                <p>
+                  <strong>This tool kit is designed to equip staff working in
+                    museums</strong>
+                  and other cultural organizations to think more intentionally
+                  and creatively about exhibition accessibility and the needs of
+                  visitors with disabilities. We summarize the project’s
+                  structure, key adaptations, and core learnings, with an
+                  emphasis on insights that may be useful to other museums and
+                  cultural organizations planning similar work. The guidance in
+                  this tool kit aims to contribute to the conversation around
+                  what it means for museums to go beyond the bare minimum of
+                  federal ADA requirements to offer a truly accessible museum
+                  experience.
+                </p>
+                <figure class="q-figure q-figure--group">
+                  <div class="q-figure--group__row columns">
+                    <figure id="foreword-fig01" class="q-figure q-figure--image column q-figure--group__item quire-grid--2">
+                      
+                      
+                      <img alt="" class="q-figure__image" src="_assets/images/figures/foreword-fig01.jpg" data-outputs-include="epub,pdf">
+                      <figcaption class="q-figure__caption" data-outputs-include="epub,pdf">
+                        <span class="q-figure__caption-content">Caption Needed</span>
+                        <span class="q-figure__credit"></span>
+                      </figcaption>
+                    </figure>
+                    <figure id="foreword-fig02" class="q-figure q-figure--image column q-figure--group__item quire-grid--2">
+                      
+                      
+                      <img alt="" class="q-figure__image" src="_assets/images/figures/foreword-fig02.jpg" data-outputs-include="epub,pdf">
+                      <figcaption class="q-figure__caption" data-outputs-include="epub,pdf">
+                        <span class="q-figure__caption-content">Caption Needed</span>
+                        <span class="q-figure__credit"></span>
+                      </figcaption>
+                    </figure>
+                  </div>
+                  <div class="q-figure--group__row columns">
+                    <figure id="foreword-fig03" class="q-figure q-figure--image column q-figure--group__item quire-grid--2">
+                      
+                      
+                      <img alt="" class="q-figure__image" src="_assets/images/figures/foreword-fig03.jpg" data-outputs-include="epub,pdf">
+                      <figcaption class="q-figure__caption" data-outputs-include="epub,pdf">
+                        <span class="q-figure__caption-content">Caption Needed</span>
+                        <span class="q-figure__credit"></span>
+                      </figcaption>
+                    </figure>
+                    <figure id="foreword-fig04" class="q-figure q-figure--image column q-figure--group__item quire-grid--2">
+                      
+                      
+                      <img alt="" class="q-figure__image" src="_assets/images/figures/foreword-fig04.jpg" data-outputs-include="epub,pdf">
+                      <figcaption class="q-figure__caption" data-outputs-include="epub,pdf">
+                        <span class="q-figure__caption-content">Caption Needed</span>
+                        <span class="q-figure__credit"></span>
+                      </figcaption>
+                    </figure>
+                  </div>
+                </figure>
+              </div>
+              
+            </div>
+          </section>
+        </section>
+  
+    <section class="quire-page quire-essay" data-footer-page-title="Accessibility at the DAM" id="page-access-at-dam">
+          <section class="quire-page__header hero">
+            <div class="hero-body">
+              <h1 class="quire-page__header__title" id="accessibility-at-the-dam">
+                Accessibility at the DAM: Past to Present
+              </h1>
+              <div class="quire-page__header__contributor"></div>
+            </div>
+          </section>
+
+          <section class="section quire-page__content">
+            <div class="container">
+              <div class="content">
+                <p>
+                  The DAM has long offered access services and inclusive
+                  programs designed to engage diverse disability communities and
+                  operates a large campus with three public buildings that meet
+                  requirements for disability access according to the Americans
+                  with Disabilities Act (ADA). However, ADA compliance is
+                  considered the bare minimum in access standards, a passing
+                  grade. In 2017, the DAM convened a cross-departmental
+                  accessibility taskforce and an Access Advisory Group
+                  (comprised of disability advocates from Denver) to provide
+                  feedback on accessibility barriers and help inform the
+                  creation of an accessibility roadmap and goals:
+                </p>
+                <ul>
+                  <li>
+                    Empower self-led and independent visits by all visitors with
+                    disabilities
+                  </li>
+                  <li>
+                    Build an organizational culture that supports our ability to
+                    engage diverse audiences
+                  </li>
+                  <li>
+                    Commit to multisensory experiences, spaces, and programs
+                    throughout the museum.
+                  </li>
+                </ul>
+                <p>
+                  <strong>In 2023, the <em>Designing for Accessibility</em> project
+                    was born</strong>
+                  as the DAM sought new ways to exceed compliance standards and
+                  further institutionalize accessibility initiatives across all
+                  museum departments.
+                </p>
+                <p>
+                  <strong>Over the course of three years, the museum is serving as a
+                    living laboratory for innovation</strong>—fostering meaningful connections between the disability
+                  community, museum staff, designers, and the public towards the
+                  ultimate goal to ensure that visitors with disabilities can
+                  access and experience the museum on their own terms and thrive
+                  in a welcoming environment for all. Rather than treating
+                  accessibility as a checklist or a set of fixed solutions, the
+                  project focuses on process—how institutions plan, listen,
+                  collaborate, and adapt when working alongside disability
+                  communities. The project unfolds over three interconnected
+                  phases, with each phase informing the next. This means that
+                  learning is iterative and accumulates and builds from phase to
+                  phase.
+                </p>
+                <p>
+                  <strong>Evaluation is an essential element for implementing
+                    accessible design.</strong>
+                  This report documents the
+                  <strong>process evolution</strong> involved in
+                  <em>Designing for Accessibility</em>, summarizing the
+                  project’s structure, key adaptations, and core learnings.
+                  Process evaluation is particularly valuable for complex or
+                  evolving initiatives where learning from the implementation
+                  process is as important as assessing final results. Our focus
+                  is not just on outcomes (“Did it work?”), but rather on how
+                  this project was implemented (“What is actually happening, and
+                  why?”). We are exploring how decisions are made, what
+                  resources are used, who is involved, and how participants
+                  experience the work. Throughout this project, learning was
+                  produced not only by outcomes but by adaptations made in
+                  response to real conditions.
+                </p>
+                <p>
+                  We share our insights so they may be useful to other museums
+                  and cultural organizations undergoing similar initiatives.
+                  This is a living document, updated as the project progresses,
+                  with pragmatic insights and resources for the museum field.
+                </p>
+                <figure class="q-figure q-figure--group">
+                  <div class="q-figure--group__row columns">
+                    <figure id="access-at-dam-fig01" class="q-figure q-figure--image column q-figure--group__item quire-grid--2">
+                      
+                      
+                      <img alt="" class="q-figure__image" src="_assets/images/figures/access-at-dam-fig01.jpg" data-outputs-include="epub,pdf">
+                      <figcaption class="q-figure__caption" data-outputs-include="epub,pdf">
+                        <span class="q-figure__caption-content">Caption Needed</span>
+                        <span class="q-figure__credit"></span>
+                      </figcaption>
+                    </figure>
+                    <figure id="access-at-dam-fig03" class="q-figure q-figure--image column q-figure--group__item quire-grid--2">
+                      
+                      
+                      <img alt="" class="q-figure__image" src="_assets/images/figures/access-at-dam-fig03.jpg" data-outputs-include="epub,pdf">
+                      <figcaption class="q-figure__caption" data-outputs-include="epub,pdf">
+                        <span class="q-figure__caption-content">Caption Needed</span>
+                        <span class="q-figure__credit"></span>
+                      </figcaption>
+                    </figure>
+                  </div>
+                  <div class="q-figure--group__row columns">
+                    <figure id="access-at-dam-fig02" class="q-figure q-figure--image column q-figure--group__item quire-grid--2">
+                      
+                      
+                      <img alt="" class="q-figure__image" src="_assets/images/figures/access-at-dam-fig02.jpg" data-outputs-include="epub,pdf">
+                      <figcaption class="q-figure__caption" data-outputs-include="epub,pdf">
+                        <span class="q-figure__caption-content">Caption Needed</span>
+                        <span class="q-figure__credit"></span>
+                      </figcaption>
+                    </figure>
+                    <figure id="access-at-dam-fig04" class="q-figure q-figure--image column q-figure--group__item quire-grid--2">
+                      
+                      
+                      <img alt="" class="q-figure__image" src="_assets/images/figures/access-at-dam-fig04.jpg" data-outputs-include="epub,pdf">
+                      <figcaption class="q-figure__caption" data-outputs-include="epub,pdf">
+                        <span class="q-figure__caption-content">Caption Needed</span>
+                        <span class="q-figure__credit"></span>
+                      </figcaption>
+                    </figure>
+                  </div>
+                  <div class="q-figure--group__row columns">
+                    <figure id="access-at-dam-fig05" class="q-figure q-figure--image column q-figure--group__item quire-grid--2">
+                      
+                      
+                      <img alt="" class="q-figure__image" src="_assets/images/figures/access-at-dam-fig05.jpg" data-outputs-include="epub,pdf">
+                      <figcaption class="q-figure__caption" data-outputs-include="epub,pdf">
+                        <span class="q-figure__caption-content">Caption Needed</span>
+                        <span class="q-figure__credit"></span>
+                      </figcaption>
+                    </figure>
+                    <figure id="access-at-dam-fig06" class="q-figure q-figure--image column q-figure--group__item quire-grid--2">
+                      
+                      
+                      <img alt="" class="q-figure__image" src="_assets/images/figures/access-at-dam-fig06.jpg" data-outputs-include="epub,pdf">
+                      <figcaption class="q-figure__caption" data-outputs-include="epub,pdf">
+                        <span class="q-figure__caption-content">Caption Needed</span>
+                        <span class="q-figure__credit"></span>
+                      </figcaption>
+                    </figure>
+                  </div>
+                </figure>
+              </div>
+              
+            </div>
+          </section>
+        </section>
+  
+    <section class="quire-page quire-essay" data-footer-page-title="Phase 1" id="page-phase-1">
+          <section class="quire-page__header hero">
+            <div class="hero-body">
+              <h1 class="quire-page__header__title" id="phase-1">Phase 1</h1>
+              <div class="quire-page__header__contributor"></div>
+            </div>
+          </section>
+
+          <section class="section quire-page__content">
+            <div class="container">
+              <div class="content">
+                <p>
+                  The project unfolded in interconnected phases, each phase
+                  informing the next, with iterative learning accumulating from
+                  phase to phase. From the beginning, the team adopted an ethos
+                  of “nothing about us without us” in the project approach and
+                  wanted all ideas generated through this project to be derived
+                  from individuals with disabilities. Throughout the project,
+                  the team engaged directly with community members with
+                  disabilities to listen and learn about accessibility barriers
+                  at the museum. The first phase of the project, Foundation and
+                  Capacity-Building, focused on creating common understanding
+                  amongst staff, community members, and design partners around
+                  language and experiences of disabled communities. Throughout
+                  these processes, we learned that co-design is not just
+                  “inviting people to the table,” it’s building the right
+                  conditions—scope, pacing, facilitation, communication, and
+                  environment—so people can actually do the work together.
+                </p>
+                <h2 id="staff-and-volunteer-accessibility-survey">
+                  Staff and Volunteer Accessibility Survey
+                </h2>
+                <p>
+                  15-question internal survey to understand how staff and
+                  volunteers perceived DAM’s accessibility commitments, how
+                  confident they felt engaging with disabled visitors and
+                  colleagues, and what would help them better integrate
+                  accessible practices into their roles.
+                </p>
+                <h3 id="what-we-learned">What We Learned</h3>
+                <p>
+                  Accessibility surveys can do more than measure culture — they
+                  can help build it. We set out to design an internal
+                  accessibility survey as a foundational tool to ground future
+                  work in staff-reported realities, rather than assumptions.
+                  What we heard in the survey:
+                </p>
+                <ul>
+                  <li>
+                    Perceptions of DAM’s commitment to accessibility are high
+                    overall; they are lowest among staff with disabilities.
+                  </li>
+                  <li>
+                    Staff and volunteers are excited to do accessibility work
+                    but don’t always know how it relates to their role
+                  </li>
+                  <li>
+                    Accommodations that are only available by request are less
+                    familiar to staff and volunteers. Visitor Operations staff
+                    are more knowledgeable about accommodations and how to
+                    request them.
+                  </li>
+                  <li>
+                    Staff see the biggest barriers to integrating access into
+                    their work as lack of institutional policies and best
+                    practices, little big picture awareness of access
+                    initiatives, and shared language around disability.
+                  </li>
+                </ul>
+                <h3 id="survey-design-from-a-survey-for-staff-to-a-survey-built-with-staff">
+                  Survey Design: From “a survey for staff” to “a survey built
+                  with staff”
+                </h3>
+                <figure id="phase1-fig06" class="q-figure q-figure--image is-pulled-right">
+                  
+                  
+                  <img alt="" class="q-figure__image" src="_assets/images/figures/phase1-fig06.jpg" data-outputs-include="epub,pdf">
+                  <figcaption class="q-figure__caption" data-outputs-include="epub,pdf">
+                    <span class="q-figure__caption-content">Caption Needed</span>
+                    <span class="q-figure__credit"></span>
+                  </figcaption>
+                </figure>
+                <p>
+                  Early in the process, the project team realized how we built
+                  the survey would shape how useful it became and very quickly
+                  recognized a mismatch between the survey’s purpose (building
+                  shared institutional capacity) and a typical evaluator-led
+                  approach (efficient, but often “handed down”). The project
+                  team invited the cross-departmental Accessibility Advocates
+                  group to co-create the survey itself which shifted the survey
+                  from being a data-gathering instrument to being a
+                  capacity-building process: an opportunity to develop shared
+                  language amongst staff, surface discomfort with phrasing, and
+                  cultivate buy-in before any survey results were even
+                  collected.
+                </p>
+                <p>
+                  The evaluator drafted 29 candidate questions as a starting
+                  pool aligned to the survey goals. The core team narrowed these
+                  to 24 for staff review. A shared Google Sheet enabled
+                  advocates to then review draft questions, debate wording,
+                  flagging discomfort, and ultimately shaping what the
+                  institution chose to ask—and how. Rankings were translated
+                  into a visual “sticker” method for an in-person debrief, where
+                  questions were grouped by level of support and revised
+                  collaboratively. In the end, the team selected 15 questions
+                  and decided to create two surveys, one for staff and one for
+                  volunteers, to better reflect role differences.
+                </p>
+                <h3 id="making-the-data-usable-dashboards-not-static-reports">
+                  Making the data usable: Dashboards, not static reports
+                </h3>
+                <p>
+                  As results emerged, the evaluator recognized that a static
+                  report would artificially constrain learning because the
+                  survey data contained meaningful variation across roles,
+                  departments, and lived experience. Survey results were then
+                  shared not as a static report, but through an interactive
+                  dashboard that helped to answer the real questions staff and
+                  leaders needed to explore. Accessibility work looks different
+                  depending on role, department, and lived experience—so the
+                  evaluator created an interactive dashboard with slicers to
+                  filter results in real time.
+                </p>
+                <p>This allowed the team to explore patterns such as:</p>
+                <ul>
+                  <li>staff vs. volunteers</li>
+                  <li>frontline vs. behind-the-scenes roles</li>
+                  <li>department groupings</li>
+                  <li>staff who identify as disabled vs. those who do not</li>
+                  <li>perceptions of how accessible DAM is</li>
+                </ul>
+                <p>
+                  The same slicers were also applied to open-ended responses, so
+                  staff could read written feedback with context—for example,
+                  what volunteers who rated DAM highly said, or what staff with
+                  disabilities identified as key barriers.
+                </p>
+                <h3 id="what-we-learned-about-the-process">
+                  What we learned about the process
+                </h3>
+                <h4 id="co-design-shifts-ownership-and-meaning">
+                  Co-design shifts ownership and meaning.
+                </h4>
+                <p>
+                  The act of co-creating the survey changed the staff’s
+                  relationship with it. Staff were not simply respondents; they
+                  became co-authors of the language and framing, which increased
+                  trust in what the survey was trying to do and why it mattered.
+                  This process also surfaced nuance which would typically have
+                  been invisible in a more top-down process. The data suggests
+                  meaningful differences across roles and departments in
+                  awareness of accommodations, comfort requesting support, and
+                  confidence using disability-related language. Those
+                  differences are exactly the kind of insight that helps leaders
+                  move from broad intentions to targeted, practical action.
+                </p>
+                <h4 id="data-literacy-is-an-access-issue">
+                  Data literacy is an access issue.
+                </h4>
+                <p>
+                  Overall, perceptions of DAM’s commitment to accessibility are
+                  high. Staff and volunteers are excited to do accessibility
+                  work—but many don’t always know where to begin or how it
+                  connects to their role. The dashboard design supported staff
+                  in asking their own questions about patterns and gaps, such as
+                  differences between departments or between staff with and
+                  without disabilities, rather than relying on a single
+                  interpretive narrative. Moving to slicer-based exploration
+                  reframed analysis from a “report delivered” to an ongoing
+                  sensemaking practice. This matters because findings only
+                  become change when people can use them.
+                </p>
+                <h4 id="tradeoff-depth-and-ownership-required-time">
+                  Tradeoff: depth and ownership required time.
+                </h4>
+                <p>
+                  The biggest loss in co-creating the survey was efficiency. The
+                  biggest gain was institutional buy-in and shared language. The
+                  process reinforced a broader lesson that would reappear later
+                  in the project: accessibility-aligned work often requires
+                  slower, more participatory design, especially early, so
+                  outputs carry legitimacy and usability later.
+                </p>
+                <figure id="phase1-fig01" class="q-figure q-figure--image">
+                  
+                  
+                  <img alt="" class="q-figure__image" src="_assets/images/figures/phase1-fig01.jpg" data-outputs-include="epub,pdf">
+                  <figcaption class="q-figure__caption" data-outputs-include="epub,pdf">
+                    <span class="q-figure__caption-content">Caption Needed</span>
+                    <span class="q-figure__credit"></span>
+                  </figcaption>
+                </figure>
+                <h2 id="listening-sessions-gathering-community-feedback">
+                  Listening Sessions: Gathering Community Feedback
+                </h2>
+                <p>
+                  We planned to bring people together, build community, learn
+                  how disabled visitors engage with the museum (what is working,
+                  what isn’t, and where should we look for inspiration), and
+                  identify accommodations that feel exceptional and why. Then we
+                  hit a reality check: we couldn’t - and shouldn’t - design or
+                  facilitate this session on our own.
+                </p>
+                <h3 id="what-we-learned-from-the-listening-sessions">
+                  What we learned from the listening sessions
+                </h3>
+                <p>Key takeaways surfaced from the listening sessions.</p>
+                <p>
+                  <strong>Communication &amp; Information Accessibility.</strong>
+                  Recommendations for clearer signage, larger font sizes, plain
+                  language, visual symbols, improved captioning and ASL options,
+                  and stronger promotion of accessibility resources in-person
+                  and online.
+                </p>
+                <p>
+                  <strong>Wayfinding &amp; Navigation.</strong> Suggestions for
+                  tactile or visual floor indicators, improved maps, simplified
+                  directional signage, and accessible navigation aids to make
+                  entrances and galleries easier to locate and explore.
+                </p>
+                <p>
+                  <strong>Physical &amp; Sensory Accessibility.</strong> High
+                  demand for multisensory and tactile experiences, adaptive
+                  interactive materials, varied seating options,
+                  sensory-friendly spaces, and accessible tools for all
+                  visitors.
+                </p>
+                <p>
+                  <strong>Inclusive Experiences.</strong> Calls arose for staff
+                  training in disability awareness and simple ASL signs,
+                  tangible ways to proactively communicate with visitors about
+                  accessibility options, and creating experiences that avoid
+                  “othering” visitors with disabilities.
+                </p>
+                <p>
+                  <strong>Representation &amp; Inclusion.</strong> Desire to see
+                  artists with disabilities featured in exhibitions, content
+                  co-created with disabled individuals, and increased
+                  representation of people with disabilities among staff and
+                  volunteers.
+                </p>
+                <h3 id="community-led-components">Community-led components</h3>
+                <p>
+                  The team identified that facilitation and design could not be
+                  divorced from the project’s values. Because the evaluator did
+                  not have lived experience to facilitate effectively, and
+                  because relying on an able-bodied facilitator outside
+                  disability communities conflicted with the project’s
+                  community-building goals, the team pivoted toward shared
+                  authority. The museum needed to hear how community members
+                  wanted the conversation structured, what accommodations would
+                  be meaningful, and what facilitation conditions would support
+                  trust and participation. So, we shifted and embraced five
+                  practices that moved us away from the familiar, museum-led
+                  sessions into a community-led model.
+                </p>
+                <h4 id="we-co-designed-with-disability-community-leaders">
+                  We co-designed with disability community leaders.
+                </h4>
+                <p>
+                  We convened 19 leaders across Denver’s disability communities
+                  early on and asked for direct feedback on the feedback session
+                  format, accommodations, recruitment, and facilitation
+                  approach. We also asked what would make participation
+                  worthwhile for community members and how they wanted to be
+                  invited in.
+                </p>
+                <h4 id="we-shifted-away-from-one-big-session-to-ten-small-conversations">
+                  We shifted away from “one big session” to “ten small
+                  conversations.”
+                </h4>
+                <p>
+                  Originally, a large auditorium sounded inclusive—more seats,
+                  more voices. But leaders helped us see how that format can
+                  limit who gets heard. We redesigned the experience to be
+                  multiple small-group conversations where each person had time
+                  and space to contribute.
+                </p>
+                <h4 id="we-moved-the-conversations-into-the-galleries">
+                  We moved the conversations into the galleries.
+                </h4>
+                <p>
+                  We initially planned to stay in a meeting room. Instead, we
+                  centered the museum itself—because being in the galleries
+                  helped participants respond to real conditions, not distant
+                  memories, and supported first-time visitors in contributing
+                  fully. Designing for comfort improved the quality of feedback.
+                  When people could settle in—physically and socially—they
+                  shared more and listened to each other more.
+                </p>
+                <h4 id="we-trained-and-compensated-community-facilitators">
+                  We trained and compensated community facilitators.
+                </h4>
+                <p>
+                  We recruited people from different disability communities to
+                  help facilitate these small group conversations. Museum staff
+                  supported logistics, wayfinding, and documentation, and
+                  community members were paid for training and facilitation and
+                  offered the flexibility to adapt prompts to their small
+                  groups. Community facilitators brought trust, shared context,
+                  and a sense of respect that outsiders can struggle to
+                  establish.
+                </p>
+                <h4 id="we-built-accommodations-into-the-experience-not-as-an-add-on">
+                  We built accommodations into the experience, not as an add-on.
+                </h4>
+                <p>
+                  Based on leader feedback, we prepared different seating types,
+                  multiple formats for information (slides, handouts, large
+                  print), touch objects, and fidget tools. We clarified
+                  entrances and accommodations in advance, and we offered
+                  practical supports like transportation help and food. We also
+                  grouped participants by similar accommodation needs, which
+                  supported shared understanding and idea-building (while mixed
+                  groups sometimes had a harder time finding common ground).
+                </p>
+                <h3 id="what-we-learned-about-the-process-2">
+                  What we learned about the process
+                </h3>
+                <p>
+                  For museums collecting community feedback, this phase of the
+                  project underscored that accessibility and trust often require
+                  choosing depth over scale, and that community-led models
+                  should be resourced accordingly.
+                </p>
+                <figure id="phase1-fig03" class="q-figure q-figure--image">
+                  
+                  
+                  <img alt="" class="q-figure__image" src="_assets/images/figures/phase1-fig03.jpg" data-outputs-include="epub,pdf">
+                  <figcaption class="q-figure__caption" data-outputs-include="epub,pdf">
+                    <span class="q-figure__caption-content">Caption Needed</span>
+                    <span class="q-figure__credit"></span>
+                  </figcaption>
+                </figure>
+                <h2 id="shared-authority-produced-trust-and-better-participation">
+                  Shared authority produced trust and better participation.
+                </h2>
+                <p>
+                  Community facilitators were able to engender a level of
+                  respect and understanding that would have been difficult for
+                  outside facilitation to replicate; community members could see
+                  themselves in the facilitators. Participants were more willing
+                  to share candidly when the conversation was led by people
+                  embedded in disability communities. This was not only a
+                  values-based choice; it shaped the quality and depth of what
+                  the museum could learn.
+                </p>
+                <h2 id="format-is-accessibility">Format is accessibility.</h2>
+                <p>
+                  Moving from a single large auditorium-style session to small
+                  groups created more space for participation and reduced the
+                  likelihood that feedback would be dominated by a few voices.
+                  The smaller setting also lent itself to being more accessible
+                  for a range of processing disabilities. Hosting the
+                  discussions in galleries also reduced abstraction:
+                  participants could react to real conditions rather than
+                  relying on memory, and conversations stayed connected to
+                  exhibitions and spatial experience.
+                </p>
+                <h2 id="tradeoffs-were-real-and-instructive">
+                  Tradeoffs were real and instructive.
+                </h2>
+                <p>
+                  The team accepted reduced facilitation consistency and less
+                  standardized questions as the cost of creating a more
+                  accessible, trust-building model. Staff also experienced the
+                  operational burden of running multiple groups, recording,
+                  note-taking, timekeeping, wayfinding, and participant support
+                  simultaneously, highlighting the staffing realities of
+                  accessible engagement.
+                </p>
+                <p>
+                  This process reminded us that accessibility isn’t only about
+                  accommodations, it’s about power, design, and trust. When the
+                  museum shared control of the format, the community didn’t just
+                  provide feedback; they helped build a more inclusive way of
+                  working.
+                </p>
+                <figure class="q-figure q-figure--group">
+                  <div class="q-figure--group__row columns">
+                    <figure id="phase1-fig04" class="q-figure q-figure--image column q-figure--group__item quire-grid--3">
+                      
+                      
+                      <img alt="" class="q-figure__image" src="_assets/images/figures/phase1-fig04.jpg" data-outputs-include="epub,pdf">
+                      <figcaption class="q-figure__caption" data-outputs-include="epub,pdf">
+                        <span class="q-figure__caption-content">Caption Needed</span>
+                        <span class="q-figure__credit"></span>
+                      </figcaption>
+                    </figure>
+                    <figure id="phase1-fig05" class="q-figure q-figure--image column q-figure--group__item quire-grid--3">
+                      
+                      
+                      <img alt="" class="q-figure__image" src="_assets/images/figures/phase1-fig05.jpg" data-outputs-include="epub,pdf">
+                      <figcaption class="q-figure__caption" data-outputs-include="epub,pdf">
+                        <span class="q-figure__caption-content">Caption Needed</span>
+                        <span class="q-figure__credit"></span>
+                      </figcaption>
+                    </figure>
+                    <figure id="phase1-fig02" class="q-figure q-figure--image column q-figure--group__item quire-grid--3">
+                      
+                      
+                      <img alt="" class="q-figure__image" src="_assets/images/figures/phase1-fig02.jpg" data-outputs-include="epub,pdf">
+                      <figcaption class="q-figure__caption" data-outputs-include="epub,pdf">
+                        <span class="q-figure__caption-content">Caption Needed</span>
+                        <span class="q-figure__credit"></span>
+                      </figcaption>
+                    </figure>
+                  </div>
+                </figure>
+              </div>
+              
+            </div>
+          </section>
+        </section>
+  
+    <section class="quire-page quire-essay" data-footer-page-title="Phase 2" id="page-phase-2">
+          <section class="quire-page__header hero">
+            <div class="hero-body">
+              <h1 class="quire-page__header__title" id="phase-2">Phase 2</h1>
+              <div class="quire-page__header__contributor"></div>
+            </div>
+          </section>
+
+          <section class="section quire-page__content">
+            <div class="container">
+              <div class="content">
+                <p>
+                  The next phase of the project was moving from community
+                  feedback to tangible accessibility interventions. Over seven
+                  months, a cohort of disabled participants met with
+                  designer-facilitators and museum staff to explore
+                  accessibility challenges and develop prototype concepts inside
+                  the museum galleries and Design Studio that specifically
+                  addressed barriers identified in the listening sessions.
+                </p>
+                <h2 id="design-working-group">Design Working Group</h2>
+                <p>
+                  The Design Working Group (DWG) had 11 individual participants
+                  who were experts in their own lived experience and advocates
+                  within the Denver disability community. DWG participants
+                  attended monthly in-person, interactive and hands-on meetings
+                  at the DAM with museum staff and local designers. They shared
+                  feedback about barriers experienced at the DAM and helped
+                  identify priorities for access needs and accommodations that
+                  addressed common barriers. They collaborated with designers to
+                  develop new product designs specifically for accessible
+                  seating and signage that aimed to allow all visitors to engage
+                  with the DAM in meaningful ways.
+                </p>
+                <h3 id="recruitment-and-cohort-composition">
+                  Recruitment and cohort composition
+                </h3>
+                <figure id="phase2-fig01" class="q-figure q-figure--image is-pulled-right">
+                  
+                  
+                  <img alt="" class="q-figure__image" src="_assets/images/figures/phase2-fig01.jpg" data-outputs-include="epub,pdf">
+                  <figcaption class="q-figure__caption" data-outputs-include="epub,pdf">
+                    <span class="q-figure__caption-content">Caption Needed</span>
+                    <span class="q-figure__credit"></span>
+                  </figcaption>
+                </figure>
+                <p>
+                  Selection decisions were less about who was “qualified” (most
+                  applicants were) and more about building a cohort that was
+                  both diverse and able to work in a fluid, collaborative
+                  process. Interviews provided insight that written applications
+                  could not, particularly around learning styles, comfort with
+                  ambiguity, and communication preferences. Staff intentionally
+                  assembled a cohort representing Deaf/deaf and hard-of-hearing,
+                  Blind/low vision, neurodivergent, wheelchair-user, and chronic
+                  pain communities while learning quickly that diversity
+                  strengthens design but increases the need for facilitation and
+                  explicit access planning.
+                </p>
+                <h3 id="feedback-loops-room-setup-and-accessibility-in-practice">
+                  Feedback loops, room setup, and accessibility in practice
+                </h3>
+                <p>
+                  The DWG revealed that “meeting design” is not neutral; it
+                  determines who can participate. Early choices, like
+                  classroom-style seating, created communication barriers for
+                  Deaf participants (who needed visual cues for speakers) and
+                  blind participants (who relied on directional audio cues).
+                  Shifting to a circle improved mutual participation. Similarly,
+                  the team learned that even seemingly minor choices, like open
+                  cups of water, can create access issues; switching to water
+                  bottles reduced spillage but introduced other challenges
+                  (e.g., opening caps). The team also grappled with the tension
+                  between recap discussions (needed due to monthly cadence) and
+                  time needed for making; the resolution was to timebox recap
+                  and use clearer agenda structures.
+                </p>
+                <h3 id="staffing-and-facilitation-capacity">
+                  Staffing and facilitation capacity
+                </h3>
+                <p>
+                  The work required more staff capacity than anticipated,
+                  particularly when participants were blind/low vision and
+                  needed orientation and physical guidance in gallery
+                  environments. The team learned to think in ratios, e.g., one
+                  staff member per 2–3 participants in galleries, and to plan
+                  welcoming/wayfinding roles explicitly. The project also
+                  revealed a structural mismatch: the grant budgeted for
+                  in-session design time for the designer-facilitator, but the
+                  reality required prep work, planning, prototype building, and
+                  coordination beyond paid hours. The assumption that one
+                  designer-facilitator could fluidly support two subgroups
+                  proved false once prototyping intensified; adding a second
+                  designer-facilitator improved continuity and focus,
+                  particularly for the signage group.
+                </p>
+                <h3 id="what-we-learned">What we learned</h3>
+                <h4 id="facilitation-is-accessibility-infrastructure">
+                  Facilitation is accessibility infrastructure.
+                </h4>
+                <p>
+                  Strong facilitation, including clear agendas, timeboxing,
+                  turn-taking, and active management of discussion, functioned
+                  as a core access support, not a stylistic preference. Many of
+                  these facilitation techniques were brought on as needed, and
+                  sometimes at the last minute, as staff had to respond in the
+                  moment to group dynamics. A core group of staff and
+                  contractors attended and facilitated every meeting, which
+                  brought about a level of trust and comfort between the
+                  “museum” and the participants.
+                </p>
+                <h4 id="structure-enables-inclusion">
+                  Structure enables inclusion.
+                </h4>
+                <p>
+                  Clear scope, expectations, and roles helped participants
+                  understand how their contributions mattered and reduced
+                  frustration caused by ambiguity. This required more
+                  facilitation than initially planned for and walked a very
+                  difficult line for staff between hearing people out and moving
+                  conversations to the “parking lot.”
+                </p>
+                <h4 id="prototyping-is-an-inclusion-strategy">
+                  Prototyping is an inclusion strategy
+                </h4>
+                <p>
+                  Hands-on making and embodied testing accelerated learning,
+                  broadened participation, and supported decision-making. Yet,
+                  it can be hard to move into prototyping when the idea is still
+                  too vague and nebulous, bringing about some creative tensions.
+                </p>
+                <h4 id="accessibility-work-takes-more-time-than-expected">
+                  Accessibility work takes more time than expected
+                </h4>
+                <p>
+                  Staff coordination, relationship-building, access planning,
+                  and follow-up required significantly more labor than initially
+                  anticipated. This was true for staff, and for the budget
+                  allotted for, and time commitment of, the
+                  designer-facilitators contracted for this project.
+                </p>
+                <h4 id="environment-shapes-participation">
+                  Environment shapes participation
+                </h4>
+                <p>
+                  Room setup, lighting, seating, pacing, and breaks directly
+                  affected who could engage comfortably. Small adjustments had
+                  outsized impacts. However, the environment can not always be
+                  changed. This may necessitate extra breaks, modeling moving
+                  throughout the space for comfort, stepping away, and even just
+                  acknowledging the uncomfortable nature of the space.
+                </p>
+                <figure id="phase2-fig03" class="q-figure q-figure--image">
+                  
+                  
+                  <img alt="" class="q-figure__image" src="_assets/images/figures/phase2-fig03.jpg" data-outputs-include="epub,pdf">
+                  <figcaption class="q-figure__caption" data-outputs-include="epub,pdf">
+                    <span class="q-figure__caption-content">Caption Needed</span>
+                    <span class="q-figure__credit"></span>
+                  </figcaption>
+                </figure>
+                <h2 id="prototypes">Prototypes</h2>
+                <p>
+                  During listening Sessions, visitors confirmed that
+                  accessibility accommodations at the DAM (like
+                  closed-captioning, verbal description and alt text, and even
+                  in-gallery seating) can help them to engage with artworks and
+                  interpretation to make their experience of the museum more
+                  meaningful. Building upon this feedback, the Working Group
+                  focused on two accessible design priorities: seating and
+                  signage. Both elements had been identified as barriers to
+                  visitors experiencing the museum independently and comfortably
+                  and therefore are in serious need of accessible redesign.
+                </p>
+                <h3 id="focus-area-signage">Focus area: Signage</h3>
+                <p>
+                  Our focus on signage grew directly from visitor feedback that
+                  accessibility accommodations help them engage with artworks
+                  and interpretation, but only if those accommodations are easy
+                  to find and consistently communicated. Our staff echoed this
+                  sentiment in the survey, mentioning that publicly sharing our
+                  commitment to accessibility is just as important as being
+                  accessible in the first place.
+                </p>
+                <p>
+                  We built an Accessibility Hub to offer information in multiple
+                  formats. A physical kiosk located in the Martin Building Sie
+                  Welcome Center shares general museum information and
+                  accessibility accommodations in multiple modes and formats:
+                  images, audio, English and Spanish captions, large print
+                  captions, and ASL, plus a QR code for accessing the same
+                  content on a personal device (for screen reading or adjustable
+                  large print).
+                </p>
+                <p>
+                  We created a digital Accessible Journey Tour to provide a
+                  non-visual way to navigate the museum. This audio tour guides
+                  visitors from the entrance of the Martin Building directly to
+                  level two in the Design Studio where visitors can explore the
+                  Designing for Accessibility project and three installed
+                  tactile models of artworks on view, each tactile includes a
+                  braille label and plays an audio description when approached.
+                  We found audio descriptions and directions support visitors
+                  who are blind, but also visitors with reading processing
+                  differences or neurodiverse visitors who prefer receiving
+                  information in multiple formats. Pairing braille, audio, and
+                  touch means the tour doesn’t depend on any particular sense to
+                  work.
+                </p>
+                <h3 id="focus-area-seating">Focus area: Seating</h3>
+                <p>
+                  Over the seven sessions, the working group gave detailed
+                  recommendations drawn directly from lived experiences. This
+                  led us to our first seating prototype, The Haven Chair.<br>
+                  We built a chair with… (summarized description of chair)<br>
+                  A tall, curved seat back, with a headrest, and movable lumbar
+                  pillow. To create a sense of enclosure and provide
+                  individualized back support.<br>
+                  A wide, fixed chair base with one fixed armrest and one open
+                  side. To support visitors of different sizes to sit in the
+                  chair, and to support the ability for visitors with mobility
+                  devices to transfer into The Haven Chair.<br>
+                  A firm seat located 18 inches off the ground that clearly
+                  indicates weight capacity and includes room for a guide dog,
+                  cane or bag.
+                </p>
+                <h3 id="what-we-learned-2">What we learned</h3>
+                <p>
+                  The Haven Chair Prototype and another Accessibility Hub Kiosk
+                  are on display in the Design Studio, giving visitors and staff
+                  the chance to interact with them directly and share feedback
+                  with the project team so that we can continue to iterate and
+                  improved these tools.
+                </p>
+                <figure id="phase2-fig02" class="q-figure q-figure--image">
+                  
+                  
+                  <img alt="" class="q-figure__image" src="_assets/images/figures/phase2-fig02.jpg" data-outputs-include="epub,pdf">
+                  <figcaption class="q-figure__caption" data-outputs-include="epub,pdf">
+                    <span class="q-figure__caption-content">Caption Needed</span>
+                    <span class="q-figure__credit"></span>
+                  </figcaption>
+                </figure>
+              </div>
+              
+            </div>
+          </section>
+        </section>
+  
+    <section class="quire-page quire-contents" data-footer-page-title="Project Updates" id="page-updates">
+          <section class="quire-page__header hero">
+            <div class="hero-body">
+              <h1 class="quire-page__header__title" id="project-updates">
+                Project Updates
+              </h1>
+              <div class="quire-page__header__contributor"></div>
+            </div>
+          </section>
+
+          <section class="section quire-page__content">
+            <div class="container">
+              <div class="quire-contents-list abstract">
+                
+                
+                <nav class="table-of-contents menu-list" data-outputs-include="pdf">
+                  <ol class="table-of-contents-list">
+                    <li class="level-1 page-item">
+                      <a href="#page-d4a-updates-blog01">Collaborate with our Designing for Accessibility
+                        Project<span class="contributor-divider"> — </span><span class="contributor"><span class="quire-contributor">Holly Harmon</span></span></a>
+                      <div class="abstract-text">
+                        Over the next three years, the museum will convene two
+                        working groups composed of people with disabilities,
+                        their care partners, and disability justice advocates to
+                        collaborate on accessible exhibition design
+                        interventions.
+                      </div>
+                    </li>
+                    <li class="level-1 page-item">
+                      <a href="#page-d4a-updates-blog02">Year One Update<span class="contributor-divider">
+                          — </span><span class="contributor"><span class="quire-contributor">Holly Harmon</span></span></a>
+                      <div class="abstract-text">
+                        “Nothing about us, without us” continues to be the
+                        project team’s guiding principle as we’ve seen the power
+                        and impact of collaborating closely with Denver’s
+                        disability communities on museum accessibility. Our
+                        focus for the first project year has been taking stock
+                        of our current accessibility standing as an institution
+                        and collaborating with our community to envision a more
+                        accessible museum experience.
+                      </div>
+                    </li>
+                  </ol>
+                </nav>
+                <div class="content"></div>
+              </div>
+              
+            </div>
+          </section>
+        </section>
+  
+    <section class="quire-page quire-essay" data-footer-page-title="Collaborate with our Designing for " data-footer-section-title="Project Updates" id="page-updates-blog01">
+          <section class="quire-page__header hero">
+            <div class="hero-body">
+              <h1 class="quire-page__header__title" id="collaborate-with-our-designing-for-accessibility-project">
+                Collaborate with our Designing for Accessibility Project
+              </h1>
+              <div class="quire-page__header__contributor">
+                <ul class="quire-contributors-list name align-left">
+                  <li class="quire-contributor" id="hharmon">
+                    <span class="quire-contributor__name">Holly Harmon</span>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </section>
+
+          <section class="section quire-page__content">
+            <div class="container">
+              <div class="content">
+                <div class="blog-link">
+                  This was originally published on March 3, 2025 as a blog post
+                  on the Denver Art Museum website at
+                  <a href="https://www.denverartmuseum.org/en/blog/designing-accessibility">https://www.denverartmuseum.org/en/blog/designing-accessibility</a>.
+                </div>
+                <figure id="blog01-fig01" class="q-figure q-figure--image is-pulled-right">
+                  
+                  
+                  <img alt="photo of the Design Studio" class="q-figure__image" src="_assets/images/figures/blog01-fig01.jpg" data-outputs-include="epub,pdf">
+                  <figcaption class="q-figure__caption" data-outputs-include="epub,pdf">
+                    <span class="q-figure__caption-content">The Ellen Bruss Design Studio at the DAM.</span>
+                    <span class="q-figure__credit"></span>
+                  </figcaption>
+                </figure>
+                <p>
+                  At the Denver Art Museum, accessibility is more than a
+                  compliance checkbox—it’s a commitment to creating an
+                  inclusive, welcoming space for all visitors. With a three-year
+                  initiative funded by the Institute of Museum and Library
+                  Services, the DAM is embarking on a transformative project,
+                  <em>Designing for Accessibility</em>. By collaborating with
+                  people with disabilities, the
+                  <a href="https://www.denverartmuseum.org/en/studio-programs#design_studio" target="_blank">Ellen Bruss Design Studio</a>
+                  will function as a living laboratory for innovation that
+                  fosters connections between the disability community, museum
+                  staff, designers, and the public. Together, we will develop
+                  tools and strategies for creating more accessible exhibitions
+                  across the museum. This endeavor culminates in a
+                  community-curated accessible design showcase featuring
+                  cutting-edge innovations in the field, which opens in July
+                  2027 to celebrate the anniversary of the passage of the
+                  Americans with Disabilities Act (ADA).
+                </p>
+                <p>
+                  The DAM has a long history of offering
+                  <a href="https://www.denverartmuseum.org/en/accessibility" target="_blank">programs and accommodations</a>
+                  tailored to visitors with disabilities, from Art &amp; About
+                  for visitors with dementia to Sensory-Friendly Mornings for
+                  kids with neurodiversity. Denver also has a unique connection
+                  to the disability rights movement. On July 5, 1978, 19
+                  disabled activists, known as the “<a href="https://www.history.com/this-day-in-history/gang-of-19-disability-activists-protest-denver-bus-system" target="_blank">Gang of 19</a>” protested the inaccessibility of Denver’s Regional
+                  Transportation District (RTD). These protests eventually led
+                  to an agreement with RTD to ensure that one-third of Denver’s
+                  buses be made wheelchair-accessible. Momentum from these
+                  protests in Denver spread across the country, culminating in
+                  the landmark passage of the ADA in 1990.
+                </p>
+                <p>
+                  Today, the DAM operates a large campus with two public
+                  buildings that meet ADA requirements. But the legal
+                  requirement is just the bare minimum.
+                  <em>Designing for Accessibility</em> provides us an
+                  opportunity to go beyond this by offering a truly accessible
+                  experience to all. It allows us to think intentionally and
+                  creatively about how our exhibitions meet the needs of
+                  visitors with disabilities.
+                </p>
+                <p>
+                  Guided by the slogan popularized by disability rights
+                  advocates in the 1990s—“Nothing about us, without us”—each
+                  part of this project will include the perspectives and voices
+                  of the disability community. Using design thinking strategies,
+                  we will work with people with disabilities not only to
+                  envision an “accessible museum experience” but also to
+                  prototype new designs to make that experience possible at the
+                  DAM.
+                </p>
+                <p>
+                  Over the next three years, the museum will convene two working
+                  groups composed of people with disabilities, their care
+                  partners, and disability justice advocates to collaborate on
+                  accessible exhibition design interventions. Partnering with
+                  local designers, the first group will be invited to share
+                  their feedback on barriers to accessibility that they
+                  experienced at the DAM and to actively participate in the
+                  creation of prototypes that make our exhibition design and
+                  display more inclusive. The prototypes will be deployed in the
+                  Design Studio for testing and refinement. If our community
+                  thinks they are successful, the prototypes will ultimately
+                  make their way throughout the museum to increase access across
+                  our campus.
+                </p>
+                <p>
+                  The second group will work with DAM staff to curate a showcase
+                  of accessible design objects in the Design Studio. The group
+                  will collaborate to select objects that tell the story of how
+                  design can empower people with disabilities in all aspects of
+                  their life. Participants will also co-create interpretative
+                  elements such as video interviews and written labels about
+                  specific objects on view, revealing their personal reflections
+                  on the theme of accessible design. The showcase will provide a
+                  platform for individuals with disabilities to share their
+                  stories, raise awareness for accessible design, and engage
+                  museum visitors with hands-on activities that encourage design
+                  thinking.
+                </p>
+                <p>
+                  By elevating the voices of the disability community and
+                  pioneering innovations in accessible exhibition design, the
+                  DAM hopes to be a model for museums worldwide. Together, we’re
+                  not just reimagining the museum experience—we’re redefining
+                  what it means to be both by and for our community.
+                </p>
+              </div>
+              
+            </div>
+          </section>
+        </section>
+  
+    <section class="quire-page quire-essay" data-footer-page-title="Year One Update" data-footer-section-title="Project Updates" id="page-updates-blog02">
+          <section class="quire-page__header hero">
+            <div class="hero-body">
+              <h1 class="quire-page__header__title" id="year-one-update">
+                Year One Update
+              </h1>
+              <div class="quire-page__header__contributor">
+                <ul class="quire-contributors-list name align-left">
+                  <li class="quire-contributor" id="hharmon">
+                    <span class="quire-contributor__name">Holly Harmon</span>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </section>
+
+          <section class="section quire-page__content">
+            <div class="container">
+              <div class="content">
+                <div class="blog-link">
+                  This was originally published on September 23, 2025 as a blog
+                  post on the Denver Art Museum website at
+                  <a href="https://www.denverartmuseum.org/en/blog/designing-accessibility-year-one-update">https://www.denverartmuseum.org/en/blog/designing-accessibility-year-one-update</a>.
+                </div>
+                <figure id="blog02-fig01" class="q-figure q-figure--image is-pulled-right">
+                  
+                  
+                  <img alt="community members at one of the access working group meetings in the DAM's Thread Studio" class="q-figure__image" src="_assets/images/figures/blog02-fig01.jpg" data-outputs-include="epub,pdf">
+                  <figcaption class="q-figure__caption" data-outputs-include="epub,pdf">
+                    <span class="q-figure__caption-content"></span>
+                    <span class="q-figure__credit"></span>
+                  </figcaption>
+                </figure>
+                <p>
+                  It has been a year since we launched
+                  <em><a href="https://www.denverartmuseum.org/en/blog/designing-accessibility" target="_blank">Designing for Accessibility</a></em>, a community-centered project that aims to transform the
+                  museum into a more welcoming and accessible place for all
+                  visitors. Over the course of the project, the museum will
+                  serve as a living laboratory for innovation—fostering
+                  meaningful connections between the disability community,
+                  museum staff, designers, and the public. The goal: to ensure
+                  that visitors with disabilities can access and experience the
+                  museum on their own terms and thrive in a welcoming
+                  environment for all.
+                </p>
+                <figure id="blog02-fig02" class="q-figure q-figure--image is-pulled-left">
+                  
+                  
+                  <img alt="community members at one of the access group meetings in the Indigenous Arts of North America gallery" class="q-figure__image" src="_assets/images/figures/blog02-fig02.jpg" data-outputs-include="epub,pdf">
+                  <figcaption class="q-figure__caption" data-outputs-include="epub,pdf">
+                    <span class="q-figure__caption-content">Community members at one of the access group meetings in
+                      the Indigenous Arts of North America gallery.</span>
+                    <span class="q-figure__credit"></span>
+                  </figcaption>
+                </figure>
+                <p>
+                  “Nothing about us, without us” continues to be the project
+                  team’s guiding principle as we’ve seen the power and impact of
+                  collaborating closely with Denver’s disability communities on
+                  museum accessibility. Our focus for the first project year has
+                  been taking stock of our current accessibility standing as an
+                  institution and collaborating with our community to envision a
+                  more accessible museum experience. Between September 2024 and
+                  August 2025, the project team completed these goals through
+                  three main activities:
+                </p>
+                <ul class="expanded">
+                  <li>
+                    <strong>Listening Sessions</strong>: We hosted two listening
+                    sessions in March and April 2025 with the goal of building
+                    relationships and better understanding how visitors with
+                    disabilities experience the DAM. Co-facilitated by six
+                    leaders from the disability community, and with 25
+                    attendees, the sessions involved group discussions and
+                    gallery explorations to identify accessibility barriers and
+                    opportunities.
+                  </li>
+                  <li>
+                    <strong>Staff and Volunteer Survey</strong>: We conducted a
+                    staff and volunteer survey to establish a baseline
+                    measurement of DAM staff and volunteers’ understanding of
+                    incorporating accessible practices into their work. This
+                    helps us to better understand their relationship to access
+                    and disability.
+                  </li>
+                  <li>
+                    <strong>Working Group:</strong> We convened a group of 11
+                    community partners with lived experience of disability for
+                    monthly meetings to identify barriers, brainstorm solutions,
+                    and prototype accessible exhibition designs in collaboration
+                    with local designer Matt Gesualdi. The group will act as
+                    co-designers to develop prototypes for accessible seating
+                    and signage that will be used in the Designing for
+                    Accessibility Showcase exhibition and improve accessibility
+                    museum-wide.
+                  </li>
+                </ul>
+                <p><strong>Design Working Group Members</strong></p>
+                <figure id="blog02-fig03" class="q-figure q-figure--image is-pulled-right">
+                  
+                  
+                  <img alt="a person with low vision touching a tactile table of a ceramic artwork" class="q-figure__image" src="_assets/images/figures/blog02-fig03.jpg" data-outputs-include="epub,pdf">
+                  <figcaption class="q-figure__caption" data-outputs-include="epub,pdf">
+                    <span class="q-figure__caption-content">A person with low vision interacting with a tactile table
+                      of a ceramic artwork.</span>
+                    <span class="q-figure__credit"></span>
+                  </figcaption>
+                </figure>
+                <ul>
+                  <li>Anmol Bhatia</li>
+                  <li>Aziza Rodriguez</li>
+                  <li>Beth Marshall</li>
+                  <li>Christine Markman</li>
+                  <li>Cori Pepelnjak</li>
+                  <li>Dan Burke</li>
+                  <li>Javier Flores</li>
+                  <li>Jocelyn Roy</li>
+                  <li>Kendall Hagar</li>
+                  <li>Nadelle Payne</li>
+                  <li>Sue Shusterman</li>
+                </ul>
+                <h2 id="key-trends">Key Trends</h2>
+                <p>
+                  Throughout the project we have worked with Trainer Evaluation
+                  to analyze data from these rich sources of feedback and have
+                  identified three key trends:
+                </p>
+                <h3 id="provide-a-more-accessible-visitor-experience">
+                  Provide a (More) Accessible Visitor Experience
+                </h3>
+                <p>
+                  We heard from staff, volunteers, and community partners that
+                  full access to museum spaces, exhibitions, and programs by
+                  visitors with disabilities is crucial. In response to the
+                  question, “Where do you feel the most welcome and included?”
+                  one listening session participant replied, “Places where I
+                  don’t have to be anyone other than myself.”
+                </p>
+                <p>
+                  Visitors confirmed that accessibility accommodations at the
+                  DAM (like closed-captioning, verbal description and alt text,
+                  and even in-gallery seating) can help them to engage with
+                  artworks and interpretation to make their experience of the
+                  museum more meaningful. While visitors applauded the current
+                  DAM accommodations, they requested more consistency of these
+                  accessibility features across all galleries and enhanced
+                  communication of these accommodations. As one survey
+                  participant said, “Publicly displaying our commitment to
+                  accessibility and what accommodations we offer is JUST as
+                  important as being accessible in the first place.”
+                </p>
+                <p>
+                  Additionally, DAM staff and visitors agree that the museum’s
+                  physical environment, especially the interior gallery doors
+                  which are not power-assist or automatic, can be a barrier to
+                  navigating the museum independently.
+                </p>
+                <h3 id="we-need-to-build-capacity">
+                  We Need to Build Capacity
+                </h3>
+                <figure id="blog02-fig04" class="q-figure q-figure--image is-pulled-right">
+                  
+                  
+                  <img alt="people sitting in chairs in a circle at one of the working group sessions in one of the arts of Asia galleries" class="q-figure__image" src="_assets/images/figures/blog02-fig04.jpg" data-outputs-include="epub,pdf">
+                  <figcaption class="q-figure__caption" data-outputs-include="epub,pdf">
+                    <span class="q-figure__caption-content"></span>
+                    <span class="q-figure__credit"></span>
+                  </figcaption>
+                </figure>
+                <p>
+                  In general, we heard that staff and volunteers view the DAM as
+                  committed to accessibility, however many asked for more
+                  support in understanding how accessibility relates to their
+                  work. Most respondents identified the need for institutional
+                  policies and best practices that would offer guidance on how
+                  accessibility can be incorporated into their project planning
+                  and workflow. This request was most common amongst DAM staff
+                  and departments who do not interact with visitors on a regular
+                  basis. While we were pleased to learn that visitor-facing
+                  staff are more confident in their knowledge of disabilities,
+                  we recognize that everyone on staff should be equipped to
+                  support visitors with disabilities. As one survey participant
+                  said, “The DAM can show its commitment to accessibility by
+                  continue to make it a museum-wide responsibility.” We know
+                  that staff and volunteer training plays an important role in
+                  helping all of us find success in this area.
+                </p>
+                <h3 id="disability-visibility-and-representation-matters">
+                  Disability Visibility and Representation Matters
+                </h3>
+                <p>
+                  Representation continues to be an incredibly important aspect
+                  of the work we do at the DAM. When it comes to people with
+                  disabilities, how can we make sure they are represented not
+                  only by staff and volunteers who make up the museum, but also
+                  through the art and artists represented on the gallery walls?
+                  We heard from our listening session participants that seeing
+                  themselves represented in the museum makes them feel welcome
+                  and a sense of belonging. We know that when people with
+                  disabilities are included in our decision-making this can
+                  result in a culture change that prioritizes their perspectives
+                  and experiences.
+                </p>
+                <p>
+                  As we move into year two of this project, we are excited to
+                  build on these learnings. The results of the survey will be
+                  shared with DAM staff and volunteers and inform the
+                  development of training resources. The Design Working Group
+                  will continue to meet monthly through 2025 to fabricate
+                  accessible design prototypes that will be on-view in the
+                  Design Studio in 2026.
+                </p>
+              </div>
+              
+            </div>
+          </section>
+        </section>
+  
+    <section class="quire-page" data-footer-page-title="Contributors" id="page-contributors">
+          <section class="quire-page__header hero">
+            <div class="hero-body">
+              <h1 class="quire-page__header__title" id="contributors">
+                Contributors
+              </h1>
+              <div class="quire-page__header__contributor"></div>
+            </div>
+          </section>
+
+          <section class="section quire-page__content">
+            <div class="container">
+              <div class="content">
+                <ul class="quire-contributors-list bio align-left">
+                  <li class="quire-contributor" id="holly-harmon">
+                    <div class="title is-5">
+                      <span class="quire-contributor__name">Holly Harmon</span>
+                    </div>
+                    <div class="media">
+                      <div class="quire-contributor__details media-content">
+                        <div class="quire-contributor__bio">
+                          Holly’s bio goes here
+                        </div>
+                        <ul>
+                          <li>
+                            <a href="#page-d4a-updates-blog01" class="quire-contributor__page-link" target="_blank">
+                              Collaborate with our Designing for Accessibility
+                              Project
+                            </a>
+                          </li>
+                          <li>
+                            <a href="#page-d4a-updates-blog02" class="quire-contributor__page-link" target="_blank">
+                              Year One Update
+                            </a>
+                          </li>
+                        </ul>
+                      </div>
+                    </div>
+                  </li>
+                  <li class="quire-contributor" id="mariah-moore">
+                    <div class="title is-5">
+                      <span class="quire-contributor__name">Mariah Moore</span>
+                    </div>
+                    <div class="media">
+                      <div class="quire-contributor__details media-content">
+                        <div class="quire-contributor__bio">
+                          Mariah’s bio goes here
+                        </div>
+                        <ul></ul>
+                      </div>
+                    </div>
+                  </li>
+                  <li class="quire-contributor" id="danielle-schulz">
+                    <div class="title is-5">
+                      <span class="quire-contributor__name">Danielle Schulz</span>
+                    </div>
+                    <div class="media">
+                      <div class="quire-contributor__details media-content">
+                        <div class="quire-contributor__bio">
+                          Danielle’s bio goes here
+                        </div>
+                        <ul></ul>
+                      </div>
+                    </div>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </section>
+
+          <section class="section quire-page__content">
+            <div class="container">
+              
+            </div>
+          </section>
+        </section>
+  
+
+  </body>
+</html>
+
+
+

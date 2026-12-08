@@ -1,0 +1,43 @@
+{
+  "_assets/fonts/inter/InterVariable-Italic.woff2": {
+    "file": "_assets/fonts/inter/InterVariable-Italic.woff2",
+    "src": "_assets/fonts/inter/InterVariable-Italic.woff2"
+  },
+  "_assets/fonts/inter/InterVariable.woff2": {
+    "file": "_assets/fonts/inter/InterVariable.woff2",
+    "src": "_assets/fonts/inter/InterVariable.woff2"
+  },
+  "_assets/fonts/montserrat/latin-wght-italic.woff2": {
+    "file": "_assets/fonts/montserrat/latin-wght-italic.woff2",
+    "src": "_assets/fonts/montserrat/latin-wght-italic.woff2"
+  },
+  "_assets/fonts/montserrat/latin-wght-normal.woff2": {
+    "file": "_assets/fonts/montserrat/latin-wght-normal.woff2",
+    "src": "_assets/fonts/montserrat/latin-wght-normal.woff2"
+  },
+  "_assets/images/spiral-overlay.png": {
+    "file": "_assets/images/spiral-overlay.png",
+    "src": "_assets/images/spiral-overlay.png"
+  },
+  "_assets/images/static-cover.jpg": {
+    "file": "_assets/images/static-cover.jpg",
+    "src": "_assets/images/static-cover.jpg"
+  },
+  "_index-Dko-V_0S.js": {
+    "file": "_assets/index-Dko-V_0S.js",
+    "name": "index",
+    "css": [
+      "_assets/index.css"
+    ],
+    "assets": [
+      "_assets/fonts/inter/InterVariable.woff2",
+      "_assets/fonts/inter/InterVariable-Italic.woff2",
+      "_assets/fonts/montserrat/latin-wght-normal.woff2",
+      "_assets/fonts/montserrat/latin-wght-italic.woff2"
+    ]
+  },
+  "_index.css": {
+    "file": "_assets/index.css",
+    "src": "_index.css"
+  }
+}
